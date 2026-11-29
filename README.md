@@ -1,38 +1,41 @@
 # MoneyTols
 
-MoneyTols is a free collection of five financial planning calculators. The site uses its existing single-file HTML design as a **shared template**: every calculator URL contains its own `index.html` copy so it can be loaded directly on static hosting, without server rewrites.
+MoneyTols is a collection of five free browser-based finance calculators. The site's existing visual design and calculator functionality remain in `index.html`. Five **focused HTML calculator pages** are generated from that source.
 
 ## Pages
 
-- `/` — homepage and calculator navigation
+- `/`: the existing site homepage, all calculator links, company/privacy/terms content, five sponsored-offer sections, and its sole 728×90 banner
 - `/debt-consolidation-loan-calculator/`
 - `/mortgage-refinance-calculator/`
 - `/business-loan-calculator/`
 - `/home-equity-loan-calculator/`
 - `/life-insurance-cost-calculator/`
 
-Each calculator URL has a page-specific title, meta description, canonical, social sharing information, visible active calculator, and structured data. `sitemap.xml` enumerates these URLs.
+Each calculator URL has its own title, description, canonical, social metadata, FAQ structured data and one focused calculator. Each generated page retains only its corresponding sponsored-offer section, not another ad unit. Informational pages remain available from the homepage via `/#about`, `/#contact`, `/#privacy`, and `/#terms`.
+
+## One shared HTML source
+
+**Edit `index.html`, not the generated calculator files directly.** Run:
+
+```sh
+node scripts/build-pages.mjs
+node scripts/build-pages.mjs --check
+node tests/verify-site.mjs
+node --test tests/calculators.test.mjs
+```
+
+The build script regenerates five static, standalone HTML documents from the homepage and keeps the common styles and calculator scripts in sync. This is an intentionally simple no-dependency workflow; a later refactor could extract shared CSS and JavaScript assets to reduce file size.
 
 ## Advertising
 
-Only one **728×90 banner slot** remains on the homepage; the site's existing five sponsored-offer link sections are preserved. The old Popunder and Social Bar integrations are removed. Banner loading, if available, still depends on the advertising network and browser. Avoid duplicating the banner script.
+The homepage keeps exactly one 728×90 display ad placement and all five sponsored-offer sections. The dedicated calculator pages include their individual sponsored-offer sections, **but no banner**. Popunder and Social Bar integrations remain removed. Ad delivery and impressions remain subject to publisher-network settings.
 
-## Quality checks
+## Validation and deployment
 
-Run `node tests/verify-site.mjs` on Node.js 18+ after editing the site.
+The repository contains code-level smoke checks and tests that exercise the site's financial formulas using a mock DOM. GitHub Actions runs these checks for PRs and pushes to main. This does **not** replace production browser testing, accessibility review, real ad-delivery checks, or independent verification of financial assumptions.
 
-Checks cover page metadata, sitemap links, active calculator pages, removal of old ad scripts, preserved banner/sponsored sections, JSON-LD parseability and example payment math. These are **smoke checks**, not complete browser, accessibility or financial-formula validation.
+After deployment, verify real HTTP 200 responses for each URL, page navigation and calculation updates in desktop/mobile browsers, the sitemap, and Google Search Console indexing. The site does not guarantee loan offers, insurance rates or underwriting outcomes.
 
-After merging and deployment, manually test all five URLs, back/forward navigation, mobile responsiveness, page source, ad display, calculation error states and Google Search Console indexing. Confirm that all new calculator URL paths serve 200 responses instead of a fallback or 404.
+## Maintenance
 
-### Keep copies in sync
-
-Because each calculator route currently carries a full HTML document, any future styling, calculator logic or privacy changes should be applied consistently to all six HTML files. For a future refactor, consider a shared build process to generate pages from one template.
-
-## Financial information
-
-Calculations are illustrative and are not financial, lending, legal or insurance advice. Sources linked on the pages provide general consumer information but do not endorse MoneyTols. No named expert review or editorial certification is claimed.
-
-## Existing assets
-
-Preserve `favicon.ico`, `images/` and `robots.txt`. Verify production social preview image responses and dimensions before releasing.
+The five calculator HTML files are generated outputs. Any new marketing text, SEO metadata, calculator logic or style changes belong in `index.html` and `scripts/build-pages.mjs`; then regenerate pages. Preserve the site's static assets in `images/`, `favicon.ico` and `robots.txt`.
