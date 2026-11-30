@@ -36,11 +36,12 @@ for (const [slug,id,title] of routes){
  assert.ok(home.includes('href="/'+slug+'/"'),slug+' homepage link');
  assert.ok(html.includes('href="/#privacy"'),slug+' homepage privacy navigation');
  assert.ok(!html.includes('abscloud.org')&&!html.includes('a013675ad0e434ae622a2e2a19ceb1a4'),slug+' no page-level ads');
- assert.ok(html.includes("if(!page)return;page.addEventListener('input',fn)"),slug+' calculator guard');
+
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(m[1]);
 }
 assert.ok(!home.includes('abscloud.org')&&!home.includes('a013675ad0e434ae622a2e2a19ceb1a4'),'no page-level ads');
 
 assert.ok(read('assets/moneytols-site.css').includes('.ftc-card'),'shared styles exist');
 assert.ok(read('assets/moneytols-calculators.js').includes('function rf()'),'shared calculator functions exist');
+assert.ok(read('assets/moneytols-calculators.js').includes("if(!page)return;page.addEventListener('input',fn)"),'shared calculator initialization guard');
 console.log('PASS: generated calculator SEO pages, navigation, sitemap, ad layout and calculator initialization');
