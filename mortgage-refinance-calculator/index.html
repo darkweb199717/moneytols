@@ -180,6 +180,8 @@
           el.classList.toggle("active",isActive);
           if(isActive){el.style.animation="none";void el.offsetWidth;el.style.animation="";}
         });
+        var homepageIntro=document.getElementById("moneytols-home-intro");
+        if(homepageIntro) homepageIntro.hidden=(name!=="consolidation");
         document.title=currentSeoPage ? baseTitle : (titles[name]||baseTitle);
         document.querySelectorAll(".ftc-topnav a[data-page]").forEach(function(a){
           if(a.getAttribute("data-page")===name){a.setAttribute("aria-current","page");}
@@ -205,12 +207,14 @@
       var moreNav=document.querySelector('.ftc-topnav a[href="/#more-calculators"]');
       if(moreNav){
         moreNav.addEventListener("click",function(e){
+          // Dedicated calculator pages link to the homepage. Never intercept cross-page links.
+          var sec=document.getElementById("more-calculators");
+          if(!sec || (moreNav.getAttribute("href")||"").charAt(0)!=="#") return;
           e.preventDefault();
           try{history.pushState(null,"","#consolidation");}
           catch(err){location.hash="consolidation";}
           showPage("consolidation");
-          var sec=document.getElementById("more-calculators");
-          if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}
+          setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);
         });
       }
       function scrollMore(){var sec=document.getElementById("more-calculators");if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}}

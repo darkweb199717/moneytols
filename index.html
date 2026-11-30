@@ -1852,6 +1852,8 @@ html[data-theme="dark"] {
 .ftc-calculator-main{width:100%;min-width:0;}
 @media (max-width:767px){.tols-ad-slot--desktop-only{display:none!important;}}
 @media (prefers-reduced-motion:reduce){.ftc-page,.ftc-card{animation:none!important;scroll-behavior:auto!important;}}
+
+#moneytols-home-intro[hidden]{display:none!important;}
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
@@ -2268,6 +2270,8 @@ html[data-theme="dark"] {
           el.classList.toggle("active",isActive);
           if(isActive){el.style.animation="none";void el.offsetWidth;el.style.animation="";}
         });
+        var homepageIntro=document.getElementById("moneytols-home-intro");
+        if(homepageIntro) homepageIntro.hidden=(name!=="consolidation");
         document.title=currentSeoPage ? baseTitle : (titles[name]||baseTitle);
         document.querySelectorAll(".ftc-topnav a[data-page]").forEach(function(a){
           if(a.getAttribute("data-page")===name){a.setAttribute("aria-current","page");}
@@ -2293,12 +2297,14 @@ html[data-theme="dark"] {
       var moreNav=document.querySelector('.ftc-topnav a[href="#more-calculators"]');
       if(moreNav){
         moreNav.addEventListener("click",function(e){
+          // Dedicated calculator pages link to the homepage. Never intercept cross-page links.
+          var sec=document.getElementById("more-calculators");
+          if(!sec || (moreNav.getAttribute("href")||"").charAt(0)!=="#") return;
           e.preventDefault();
           try{history.pushState(null,"","#consolidation");}
           catch(err){location.hash="consolidation";}
           showPage("consolidation");
-          var sec=document.getElementById("more-calculators");
-          if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}
+          setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);
         });
       }
       function scrollMore(){var sec=document.getElementById("more-calculators");if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}}
