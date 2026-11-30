@@ -15,6 +15,14 @@ const pages=[
  {id:'insurance',slug:'life-insurance-cost-calculator',title:'Life Insurance Cost Calculator | MoneyTols',description:'Estimate life insurance coverage needs, coverage gaps and illustrative annual or monthly premium scenarios.'}
 ];
 const source=read('index.html');
+const cssMatch=source.match(/<style>([\s\S]*?)<\/style>/);
+const calcMatch=source.match(/<script id="moneytols-commercial-calculators">([\s\S]*?)<\/script>/);
+assert.ok(cssMatch && calcMatch,'homepage must retain single-source CSS and calculator functions');
+const assets=[['assets/moneytols-site.css',cssMatch[1].trim()+'\n'],['assets/moneytols-calculators.js',calcMatch[1].trim()+'\n']];
+function writeOrCheck(dest,content){
+ if(process.argv.includes('--check')) assert.equal(read(dest),content,dest+' needs regeneration');
+ else writeFileSync(path.join(root,dest),content,'utf8');
+}
 function generate(page){
  let html=source;
  // Homepage-only introduction supplies the site-wide H1. Remove it from focused calculator pages.
@@ -59,11 +67,15 @@ function generate(page){
  const schemas=[...html.matchAll(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g)];
  assert.equal(schemas.length,2,'expected two structured-data scripts');
  html=html.replace(schemas[1][0],'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':graph})+'</script>');
+ // Dedicated routes share cached CSS and JS while the homepage remains the editable HTML source.
+ html=html.replace(cssMatch[0],'<link rel="stylesheet" href="/assets/moneytols-site.css"/>');
+ html=html.replace(calcMatch[0],'<script src="/assets/moneytols-calculators.js" defer></script>');
  assert.equal((html.match(/<h1\b/g)||[]).length,1,'one visible calculator H1 per HTML page');
  assert.equal((html.match(/<div class="ftc-page active"/g)||[]).length,1,'one active section');
  assert.equal((html.match(/class="tols-ad-slot/g)||[]).length,0,'ads only on homepage');
  return html;
 }
+for(const [dest,content] of assets) writeOrCheck(dest,content);
 let changed=0;
 for(const page of pages){
  const dest=page.slug+'/index.html',rendered=generate(page);
