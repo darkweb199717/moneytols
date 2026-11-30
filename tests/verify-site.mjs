@@ -14,6 +14,7 @@ const sitemap=read('sitemap.xml'),home=read('index.html');
 assert.ok(sitemap.includes('https://moneytols.com/'));
 assert.equal((home.match(/class="tols-ad-slot tols-ad-slot--desktop-only"/g)||[]).length,1,'one homepage banner');
 assert.equal((home.match(/<h1 id="moneytols-home-title"/g)||[]).length,1,'one primary homepage heading');
+assert.ok(home.includes('homepageIntro.hidden=(name!=="consolidation")'),'homepage intro follows active page');
 assert.ok(home.includes('Free Finance Calculators for Loans, Mortgages and Insurance'),'homepage SEO introduction');
 assert.ok(home.includes('Estimated effective annual rate'),'business annual-rate label');
 assert.ok(home.includes('Math.max(0,need-coverage)'),'non-negative insurance gap');
@@ -35,6 +36,10 @@ for (const [slug,id,title] of routes){
  assert.ok(sitemap.includes('https://moneytols.com/'+slug+'/'),slug+' sitemap');
  assert.ok(home.includes('href="/'+slug+'/"'),slug+' homepage link');
  assert.ok(html.includes('href="/#privacy"'),slug+' homepage privacy navigation');
+
+ assert.ok(html.includes('href="/#more-calculators"'),slug+' All Calculators returns home');
+ assert.ok(html.includes('if(!sec || (moreNav.getAttribute("href")||"").charAt(0)!=="#") return;'),slug+' no cross-page link interception');
+
  assert.ok(!html.includes('abscloud.org')&&!html.includes('a013675ad0e434ae622a2e2a19ceb1a4'),slug+' no page-level ads');
 
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(m[1]);
