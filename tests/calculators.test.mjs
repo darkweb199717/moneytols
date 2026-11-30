@@ -79,3 +79,17 @@ test('life insurance coverage and illustrative monthly premium are consistent',(
  assert.ok(Math.abs(value(x.$('li-monthly').textContent)-83.33)<.01);
  assert.match(x.$('li-warning').textContent,/NOT an insurer quote/);
 });
+
+test('life insurance reports zero shortfall and separately identifies surplus',()=>{
+ const x=mount({'li-income':50000,'li-years':10,'li-debts':0,'li-savings':0,'li-coverage':700000,'li-rate':2,'li-age':35,'li-term':20,'li-tobacco':'no'});
+ x.calcs.li();
+ assert.equal(value(x.$('li-gap').textContent),0,'coverage gap cannot be negative');
+ assert.match(x.$('li-warning').textContent,/coverage surplus: \$200,000/i,'show the surplus clearly');
+});
+test('business borrowing cost uses effective annual rate and does not confuse it with disclosed APR',()=>{
+ const x=mount({'bs-amount':12000,'bs-rate':12,'bs-years':1,'bs-fee':0});
+ x.calcs.bs();
+ assert.ok(value(x.$('bs-apr').textContent)>12,'effective annual rate is greater than the nominal annual rate for monthly compounding');
+ assert.match(html,/Estimated effective annual rate/);
+ assert.match(html,/not necessarily the same as a lender-disclosed APR/i);
+});
