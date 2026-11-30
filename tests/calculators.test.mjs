@@ -84,7 +84,7 @@ test('life insurance reports zero shortfall and separately identifies surplus',(
  const x=mount({'li-income':50000,'li-years':10,'li-debts':0,'li-savings':0,'li-coverage':700000,'li-rate':2,'li-age':35,'li-term':20,'li-tobacco':'no'});
  x.calcs.li();
  assert.equal(value(x.$('li-gap').textContent),0,'coverage gap cannot be negative');
- assert.match(x.$('li-warning').textContent,/coverage surplus: \\$200,000/i,'show the surplus clearly');
+ assert.match(x.$('li-warning').textContent,/coverage surplus: \$200,000/i,'show the surplus clearly');
 });
 test('business borrowing cost uses effective annual rate and does not confuse it with disclosed APR',()=>{
  const x=mount({'bs-amount':12000,'bs-rate':12,'bs-years':1,'bs-fee':0});
