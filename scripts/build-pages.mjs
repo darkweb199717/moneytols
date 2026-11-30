@@ -17,6 +17,10 @@ const pages=[
 const source=read('index.html');
 function generate(page){
  let html=source;
+ // Homepage-only introduction supplies the site-wide H1. Remove it from focused calculator pages.
+ html=html.replace(/<section class="ftc-hero" id="moneytols-home-intro"[\\s\\S]*?<\\/section>\\s*/,'');
+ // The homepage uses an H2 for the embedded consolidation calculator; restore its H1 on the dedicated route.
+ if(page.id==='consolidation') html=html.replace('<h2 class="mt-calculator-primary-heading">Debt Consolidation Loan Calculator</h2>','<h1>Debt Consolidation Loan Calculator</h1>');
  const marker=/<div class="ftc-page(?: active)?" id="page-([^"]+)">/g;
  const boundaries=[...html.matchAll(marker)];
  assert.equal(boundaries.length,9,'expected exactly five calculators and four informational pages');
