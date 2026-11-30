@@ -1797,3 +1797,5 @@ html[data-theme="dark"] {
 .ftc-calculator-main{width:100%;min-width:0;}
 @media (max-width:767px){.tols-ad-slot--desktop-only{display:none!important;}}
 @media (prefers-reduced-motion:reduce){.ftc-page,.ftc-card{animation:none!important;scroll-behavior:auto!important;}}
+
+#moneytols-home-intro[hidden]{display:none!important;}
