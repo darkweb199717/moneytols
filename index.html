@@ -1856,47 +1856,6 @@ html[data-theme="dark"] {
 .ftc-calculator-main{min-width:0;width:100%;}
 #moneytols-home-intro[hidden]{display:none!important;}
 @media(max-width:767px){.tols-ad-slot--desktop-only{display:none!important;}}
-
-/* MoneyTols UI + ad placement polish (single HTML build). */
-.ftc-wrap{width:100%;max-width:1180px;margin-inline:auto}
-.ftc-topnav{position:relative;z-index:10;gap:8px}
-.ftc-topnav-brand{white-space:nowrap}
-.ftc-topnav a,.tols-theme-toggle{min-height:42px;display:inline-flex;align-items:center;justify-content:center}
-.ftc-topnav a:focus-visible,.ftc-sponsored-btn:focus-visible,.mt-partner-spotlight a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
-#moneytols-home-intro{padding:clamp(24px,4vw,44px);margin-bottom:20px}
-#moneytols-home-intro h1{max-width:940px;font-size:clamp(1.8rem,3.8vw,3rem);line-height:1.12}
-#moneytols-home-intro p{max-width:820px}
-.mt-quick-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
-.mt-quick-links a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:.83rem;font-weight:650;transition:background .2s}
-.mt-quick-links a:hover,.mt-quick-links a:focus-visible{background:rgba(255,255,255,.26)}
-.ftc-hero{margin-bottom:22px}
-.ftc-card{overflow-wrap:anywhere}
-.ftc-grid,.mt-new-fields,.mt-results{min-width:0}
-.mt-results{scroll-margin-top:24px}
-.mt-display-ad{max-width:790px;margin:22px auto 26px;padding:12px 14px 16px;border:1px solid var(--glass-border);border-radius:18px;background:var(--glass-bg-subtle);text-align:center}
-.mt-display-ad .mt-ad-label{font-size:.65rem;letter-spacing:.13em;text-transform:uppercase;color:var(--text-tertiary);font-weight:750;margin-bottom:7px}
-.mt-display-ad .tols-ad-slot{width:728px;height:90px;min-height:90px;max-width:100%;padding:0;margin:0 auto;border:none;background:transparent;overflow:hidden}
-.mt-partner-spotlight{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:26px 0;padding:20px 22px;border:1px solid var(--glass-border);border-radius:18px;background:var(--glass-bg-strong)}
-.mt-partner-spotlight .mt-partner-copy{max-width:650px}
-.mt-partner-spotlight .mt-sponsored-label{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-tertiary);font-weight:800;margin-bottom:5px}
-.mt-partner-spotlight h3{font-size:1.05rem;color:var(--text-primary);margin:0 0 5px}
-.mt-partner-spotlight p{font-size:.85rem;color:var(--text-secondary);line-height:1.55;margin:0}
-.mt-partner-spotlight a{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:43px;padding:10px 18px;border-radius:11px;color:#fff;background:var(--brand);font-size:.85rem;font-weight:750}
-.ftc-sponsored-bar{overflow-wrap:anywhere}
-@media(max-width:780px){
- .ftc-wrap{padding:16px 14px 36px}
- .ftc-topnav{border-radius:16px;gap:6px;align-items:center}
- .ftc-topnav-brand{flex-basis:100%;margin-bottom:4px}
- .ftc-topnav a{flex:1 1 auto;white-space:normal;text-align:center;font-size:.8rem;padding:8px 10px}
- .tols-theme-toggle{width:auto;flex:1 1 100%;margin:0}
- .mt-partner-spotlight{flex-direction:column;align-items:stretch;padding:18px}
- .mt-partner-spotlight a{width:100%}
- .ftc-hero{padding:26px 20px}
- .ftc-grid{grid-template-columns:1fr}
- .ftc-card:hover{transform:none}
-}
-@media(max-width:767px){.mt-display-ad{display:none!important}}
-@media(max-width:420px){.ftc-topnav a{flex:1 1 42%}.mt-quick-links a{width:100%;justify-content:center}}
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
@@ -1928,22 +1887,12 @@ html[data-theme="dark"] {
 <h1 id="moneytols-home-title">Free Finance Calculators for Loans, Mortgages and Insurance</h1>
 <p>Explore five free calculators for debt consolidation, mortgage refinancing, business loans, home equity, and illustrative life insurance costs. Choose a calculator below and compare options with your own figures.</p>
 <p class="ftc-note">Planning estimates only — not a lender offer, personalized financial advice or insurance quote.</p>
-<nav class="mt-quick-links" aria-label="Choose a calculator">
-<a href="#consolidation">Debt consolidation</a>
-<a href="#refinance">Mortgage refinance</a>
-<a href="#business">Business loan</a>
-<a href="#equity">Home equity</a>
-<a href="#insurance">Life insurance</a>
-</nav>
 </section>
 
 <div class="ftc-page active" id="page-consolidation">
 <nav aria-label="Breadcrumb" class="ftc-breadcrumb"><ol><li><a href="#consolidation">Home</a></li><li aria-hidden="true">›</li><li aria-current="page">Debt Consolidation Loan Calculator</li></ol></nav>
 <header class="ftc-hero"><div class="ftc-badge">Free finance planning tool</div><h2 class="mt-calculator-primary-heading">Debt Consolidation Loan Calculator</h2><p>Compare your existing debts with one consolidation loan, including fees, payments and lifetime interest.</p></header>
-<section class="mt-display-ad" aria-label="Advertisement">
-<div class="mt-ad-label">Advertisement</div>
-<div class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" id="tols-ad-728x90"></div>
-</section>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" id="tols-ad-728x90" style="max-width:100%;overflow:hidden;"></div>
 <div class="ftc-calculator-layout"><div class="ftc-calculator-main"><section class="ftc-card">
 <h2>Enter your details</h2><div class="mt-new-fields"><p class="ftc-note">Each existing debt is amortized independently at its own APR and payment. The new consolidation loan is modeled with a fixed rate, fixed term, and fee-adjusted principal. Total cost compares all remaining existing interest against new interest plus the origination fee.</p><div id="dc-debts"><div class="mt-debt-row" data-row="0"><div class="ftc-field"><label>Balance ($)</label><input aria-label="Debt 1 Balance ($)" class="mt-debt-balance" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="12000"/></div><div class="ftc-field"><label>APR (%)</label><input aria-label="Debt 1 APR (%)" class="mt-debt-apr" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="23"/></div><div class="ftc-field"><label>Monthly payment ($)</label><input aria-label="Debt 1 Monthly payment ($)" class="mt-debt-payment" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="400"/></div><button aria-label="Remove this debt" class="mt-remove-debt" type="button">Remove</button></div><div class="mt-debt-row" data-row="1"><div class="ftc-field"><label>Balance ($)</label><input aria-label="Debt 2 Balance ($)" class="mt-debt-balance" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="8000"/></div><div class="ftc-field"><label>APR (%)</label><input aria-label="Debt 2 APR (%)" class="mt-debt-apr" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="18"/></div><div class="ftc-field"><label>Monthly payment ($)</label><input aria-label="Debt 2 Monthly payment ($)" class="mt-debt-payment" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="260"/></div><button aria-label="Remove this debt" class="mt-remove-debt" type="button">Remove</button></div><div class="mt-debt-row" data-row="2"><div class="ftc-field"><label>Balance ($)</label><input aria-label="Debt 3 Balance ($)" class="mt-debt-balance" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="5000"/></div><div class="ftc-field"><label>APR (%)</label><input aria-label="Debt 3 APR (%)" class="mt-debt-apr" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="14"/></div><div class="ftc-field"><label>Monthly payment ($)</label><input aria-label="Debt 3 Monthly payment ($)" class="mt-debt-payment" inputmode="decimal" max="100000000" min="0" step="any" type="number" value="140"/></div><button aria-label="Remove this debt" class="mt-remove-debt" type="button">Remove</button></div></div><button class="ftc-btn ftc-btn-secondary" id="mt-add-debt" type="button">+ Add another debt</button><div class="ftc-field"><label for="dc-loan-apr">New loan APR (%)</label><input id="dc-loan-apr" inputmode="decimal" max="100" min="0" step="any" type="number" value="11"/></div><div class="ftc-field"><label for="dc-years">New loan term (years)</label><input id="dc-years" inputmode="decimal" max="40" min="1" step="any" type="number" value="5"/></div><div class="ftc-field"><label for="dc-fee">Origination fee (%)</label><input id="dc-fee" inputmode="decimal" max="30" min="0" step="any" type="number" value="3"/></div><p class="ftc-note">Assumes fixed rates and monthly payments; the origination fee is deducted from proceeds, so the new loan is grossed up. Compare total costs even if the new payment is lower.</p></div><p aria-live="polite" class="mt-validation" id="mt-error-consolidation" role="alert"></p>
 </section><section class="ftc-card ftc-faq" style="margin-top:20px"><h2>Frequently asked questions</h2><details><summary>Can consolidation save money?</summary><p>It may reduce interest if the new APR and fees are low enough. Compare total cost and payoff time, not only the monthly payment.</p></details><details><summary>What if I cannot afford a debt payment?</summary><p>The calculator flags payments that do not cover monthly interest or require extremely long repayment. Contact creditors for options.</p></details><details><summary>Does a debt consolidation loan always save interest?</summary><p>No. A lower APR can still cost more if the new term is much longer or the origination fee is high. Compare total interest and fees as well as monthly payments.</p></details><details><summary>Is a balance transfer the same as a consolidation loan?</summary><p>No. Balance-transfer cards can use introductory rates with a deadline and fee; a consolidation loan generally has a fixed repayment schedule. This tool models the loan scenario.</p></details></section><section class="ftc-card" style="margin-top:20px"><h2>Your estimate</h2><div aria-live="polite" class="mt-results"><div class="mt-result"><span>New monthly payment</span><strong id="dc-newpay">—</strong></div><div class="mt-result"><span>Current monthly payment</span><strong id="dc-oldpay">—</strong></div><div class="mt-result"><span>Monthly payment difference</span><strong id="dc-monthly">—</strong></div><div class="mt-result"><span>New loan interest + fee</span><strong id="dc-newinterest">—</strong></div><div class="mt-result"><span>Existing estimated interest</span><strong id="dc-oldinterest">—</strong></div><div class="mt-result"><span>Estimated total cost difference</span><strong id="dc-net">—</strong></div><div class="mt-result"><span>Estimated original payoff duration</span><strong id="dc-duration">—</strong></div></div></section>
@@ -1951,12 +1900,6 @@ html[data-theme="dark"] {
 <section class="ftc-card mt-keyword-guide" style="margin-top:20px" aria-label="Additional loan and insurance guidance"><h2>Debt consolidation loan rates and debt payoff options</h2><p>Comparing <strong>debt consolidation loan rates</strong> is about more than finding a smaller monthly payment. A longer loan term may lower what you pay each month while increasing total interest. Enter the balance, APR and payment for each credit card or existing loan to see how the combined debt compares with a new fixed-rate consolidation loan.</p><p>For a <strong>credit card debt consolidation calculator</strong>, use the actual card APR rather than a promotional rate that will expire soon. Include any loan origination fee, and check how long it would take to pay off the original balances at today’s payments. If a balance transfer card has a promotional 0% APR, compare its transfer fee and promotion expiration separately; this calculator models installment loan consolidation, not changing card promotional terms.</p><p>The <strong>debt payoff comparison</strong> shows estimated monthly payment differences and total cost differences. A positive monthly saving does not necessarily mean lower lifetime cost. If your original payments do not cover the monthly interest, increase the payment or discuss your options with the lender before relying on the results.</p><h3>How to compare debt consolidation loan offers</h3><p>Start with the payoff balances on your current debts, not the original amounts borrowed. Compare a personal loan for debt consolidation using the same payoff amount, the lender’s disclosed APR, origination fee and repayment term. If the lender deducts a fee from the disbursement, you may need to borrow more to clear every balance.</p><p><strong>Illustrative example:</strong> A $15,000 fixed-rate loan at 12% annual interest over 48 months has a payment of about $395 per month before fees, assuming monthly amortization. A longer term generally lowers that payment but increases interest paid. This example is not a current rate quote.</p><h3>Debt consolidation questions worth checking</h3><p><strong>Does consolidating credit card debt improve my credit?</strong> It depends on credit utilization, payment history, credit inquiries and whether you accumulate new balances. <strong>Is a lower payment always better?</strong> No. Compare total repayment cost and fees, not only the monthly amount.</p>
 <h3>Before comparing offers</h3><ul class="mt-guide-checklist"><li><strong>Compare loan APR and origination fees:</strong> Use the prospective lender’s rate and upfront fees rather than an advertised “starting at” APR.</li><li><strong>Check the full payoff period:</strong> Compare the remaining payoff duration on each existing debt against the proposed new term.</li><li><strong>Separate eligibility from affordability:</strong> Credit score and lender approval can affect the rate offered; this tool does not check eligibility.</li></ul></section>
 <section class="ftc-card" id="more-calculators" style="margin-top:20px"><h2>Explore all five calculators</h2><div class="ftc-calc-hub"><a class="ftc-calc-tile" data-page="consolidation" href="#consolidation"><strong>Debt Consolidation Loan Calculator</strong><span>Compare your existing debts with one consolidation loan, including fees, payments and lifetime interest.</span></a><a class="ftc-calc-tile" data-page="refinance" href="#refinance"><strong>Mortgage Refinance Calculator</strong><span>Estimate a new mortgage payment, closing costs, monthly savings and refinance break-even.</span></a><a class="ftc-calc-tile" data-page="business" href="#business"><strong>Business Loan Calculator</strong><span>Estimate business loan payments, financing fees, total interest and the true cost of borrowing.</span></a><a class="ftc-calc-tile" data-page="equity" href="#equity"><strong>Home Equity Loan Calculator</strong><span>Estimate how much home equity you may borrow and the monthly repayment for a fixed-rate home equity loan.</span></a><a class="ftc-calc-tile" data-page="insurance" href="#insurance"><strong>Life Insurance Cost Calculator</strong><span>Estimate your life insurance coverage needs and explore illustrative premium assumptions—not insurer quotes.</span></a></div></section>
-<aside class="mt-partner-spotlight" aria-label="Sponsored partner resource">
- <div class="mt-partner-copy"><div class="mt-sponsored-label">Sponsored partner resource</div>
- <h3>Explore a partner offer</h3>
- <p>Optional third-party offers, separate from MoneyTols calculations. Review the provider's terms before continuing.</p></div>
- <a rel="noopener noreferrer sponsored" target="_blank" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f">View sponsored offer</a>
-</aside>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
