@@ -3046,10 +3046,8 @@
 /* Adsterra banner placements: isolated from inputs, with reserved responsive space. */
 .tols-ad-slot { display:block; box-sizing:border-box; overflow:hidden; max-width:100%; margin:20px auto; text-align:center; }
 .tols-ad-slot--desktop-only { width:min(100%,728px); min-height:90px; }
-.tols-ad-slot--mobile { display:none; width:320px; min-height:50px; }
 @media(max-width:767px) {
   .tols-ad-slot--desktop-only { display:none !important; }
-  .tols-ad-slot--mobile { display:block; }
 }
 @media print { .tols-ad-slot { display:none !important; } }
 </style>
@@ -3122,7 +3120,6 @@
 </header>
 <!-- Sponsored display advertising: separate from calculator controls -->
 <div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90"></div>
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3453,7 +3450,6 @@
 </header>
 <!-- Sponsored display advertising: separate from calculator controls -->
 <div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-hourly"></div>
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-hourly"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3599,7 +3595,6 @@
 </header>
 <!-- Sponsored display advertising: separate from calculator controls -->
 <div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-loan"></div>
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-loan"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3748,7 +3743,6 @@
 </header>
 <!-- Sponsored display advertising: separate from calculator controls -->
 <div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-mortgage"></div>
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-mortgage"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3910,7 +3904,6 @@
 </header>
 <!-- Sponsored display advertising: separate from calculator controls -->
 <div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-savings"></div>
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-savings"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -5005,6 +4998,23 @@
     });
   },{passive:true});
 })();
+</script>
+<script id="tols-adsterra-page-level">
+/* Adsterra Social Bar and Popunder units, sourced from the previous MoneyTols configuration.
+   These formats can open overlays or new tabs; keep enabled only if compliant with publisher rules. */
+window.addEventListener("load",function(){
+  setTimeout(function(){
+    [
+      "https://gigglehiccup.com/a0/13/67/a013675ad0e434ae622a2e2a19ceb1a4.js",
+      "https://gigglehiccup.com/88/fe/24/88fe24305dd70c11f5ee2fb12de9239a.js"
+    ].forEach(function(url){
+      var script=document.createElement("script");
+      script.src=url;
+      script.async=true;
+      document.body.appendChild(script);
+    });
+  },1500);
+});
 </script>
 </body>
 </html>
