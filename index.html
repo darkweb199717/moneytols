@@ -6,6 +6,8 @@
 <script>if (window.top !== window.self) { window.top.location = window.self.location; }</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="google-adsense-account" content="ca-pub-7574125699858795"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7574125699858795" crossorigin="anonymous"></script>
 <script id="tols-theme-preload">
     (function(){
       try {
@@ -4115,33 +4117,33 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p>What we collect, why, and the choices you have. Last updated October 2026.</p>
+<p>What we collect, why, and the choices you have. Last updated December 2026.</p>
 </header>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <section class="ftc-card" style="margin-top:20px">
 <h2 style="font-size:1.1rem;margin-bottom:14px">The short version</h2>
-<p style="color:var(--text-secondary)">You don't need an account to use MoneyTols, and the figures you type into our calculators are processed right in your browser — they never touch our servers. This policy covers the handful of things we do collect around the edges: basic analytics and, potentially, advertising.</p>
+<p style="color:var(--text-secondary)">You do not need an account to use MoneyTols. Figures entered into the calculators are processed in your browser rather than being submitted to MoneyTols. Hosting and third-party providers may process technical data as described below.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">What we actually collect</h2>
 <ul style="color:var(--text-secondary);padding-left:22px">
-<li><strong>Site analytics:</strong> aggregate, anonymized data — page views, rough location (country/city), device type — used to see which tools people find useful.</li>
-<li><strong>Cookies:</strong> small files that may be set for analytics or ad delivery, covered in more detail below.</li>
+<li><strong>Technical data:</strong> hosting services may process IP addresses, request details, browser information, and security logs while delivering this website.</li>
+<li><strong>Cookies and local storage:</strong> our light/dark theme setting is stored in your browser. If enabled and permitted, Google advertising and other third parties may use cookies, IP addresses, or similar technologies to serve and measure ads.</li>
 <li><strong>Anything you email us:</strong> we hold onto that conversation so we can respond and, where relevant, fix or improve a tool.</li>
 </ul>
 </section>
 <section class="ftc-card">
-<h2 style="font-size:1.1rem;margin-bottom:14px">Ads on this site</h2>
-<p style="color:var(--text-secondary)">We may run ads through third-party advertising networks, including Adsterra. These networks may use cookies or similar technologies to display and measure advertisements in accordance with their own privacy policies.</p>
+<h2 style="font-size:1.1rem;margin-bottom:14px">Advertising and sponsored partner links</h2>
+<p style="color:var(--text-secondary)">MoneyTols has integrated Google AdSense Auto Ads (publisher ca-pub-7574125699858795); Google ads may appear only after Google approves the site and ad serving is enabled. Google and its partners may use cookies, web beacons, IP addresses, or similar identifiers for ad delivery, measurement, and personalization where permitted. Learn how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner sites policy</a>. We also display clearly labeled sponsored partner links. Following a partner link opens an independent website that may use its own cookies, redirects, and privacy practices. MoneyTols may earn compensation from qualifying visits or actions.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Other services we use</h2>
-<p style="color:var(--text-secondary)">Behind the scenes we may rely on third parties for hosting, analytics, or advertising delivery. Each of those has its own privacy practices governing the data that passes through them.</p>
+<p style="color:var(--text-secondary)">We rely on external providers for hosting, web fonts, and chart resources, and may use Google AdSense for ads. These providers may process technical request data when your browser loads their services. Sponsored destination websites are operated independently of MoneyTols.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Your control over this</h2>
-<p style="color:var(--text-secondary)">Cookies can be switched off entirely in your browser settings whenever you like. The site — and every calculator on it — still works fine without them.</p>
+<p style="color:var(--text-secondary)">You may manage or block cookies and clear local storage in your browser settings; your saved theme preference may reset. Where required, consent choices for Google advertising must be provided through a certified consent management platform.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">If this policy changes</h2>
@@ -4188,7 +4190,7 @@
 </nav>
 
 <h1>Terms of Use</h1>
-<p>The ground rules for using MoneyTols. Last updated October 2026.</p>
+<p>The ground rules for using MoneyTols. Last updated December 2026.</p>
 </header>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
@@ -4253,7 +4255,7 @@
 <div class="ftc-footer-grid">
 <div class="ftc-footer-brand">
 <span class="ftc-topnav-brand">MoneyTols</span>
-<p>Free, fast and transparent financial calculators for everyday money questions — no signup, no paywall, no data collected.</p>
+<p>Free, fast and transparent financial calculators for everyday money questions — no signup or paywall; calculator inputs stay in your browser.</p>
 <p class="ftc-footer-source">Figures use the 2026 IRS brackets and standard deductions from Revenue Procedure 2025-32.</p>
 </div>
 <nav aria-label="Footer calculators" class="ftc-footer-col">
@@ -4323,14 +4325,6 @@
           history.pushState(null,"","#"+name);
           showPage(name);
         });
-      });
-      var adResizeTimer;
-      window.addEventListener("resize",function(){
-        clearTimeout(adResizeTimer);
-        adResizeTimer=setTimeout(function(){
-          var active=document.querySelector(".ftc-page.active");
-          if(active) active.querySelectorAll("[data-ad-key]").forEach(watchSlot);
-        },300);
       });
       window.addEventListener("popstate",function(){
         showPage(location.hash.replace("#",""));
