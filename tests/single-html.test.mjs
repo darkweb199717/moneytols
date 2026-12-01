@@ -19,7 +19,9 @@ test('single HTML structure, content, and sitemap',()=>{
   assert.ok(robots.includes('Sitemap: https://moneytols.com/sitemap.xml'));
 });
 test('advertising choices and sponsored links remain unchanged',()=>{
-  assert.equal((html.match(/<div aria-label="Advertisement" class="tols-ad-slot/g)||[]).length,1);
+  assert.equal((html.match(/id="tols-ad-728x90"/g)||[]).length,1,'only one display banner');
+  assert.ok(html.includes('class="mt-display-ad"'),'banner has a clearly labeled container');
+  assert.equal((html.match(/class="mt-partner-spotlight"/g)||[]).length,1,'one extra sponsored partner card');
   assert.equal((html.match(/<section aria-label="Sponsored offers"/g)||[]).length,5);
   assert.ok(html.includes('de92a391780c180a5e472f0280631943'));
   assert.ok(!html.includes('abscloud.org'),'Popunder removed');
@@ -43,4 +45,6 @@ test('single page navigation exposes all pages and correctly handles hash routes
   assert.ok(html.includes('id="more-calculators"'));
   assert.ok(html.includes('if(intro)intro.hidden=name!=="consolidation"'));
   assert.ok(html.includes('var name=decodeURIComponent(location.hash.slice(1))'));
+  assert.equal((html.match(/class="mt-quick-links"/g)||[]).length,1,'calculator quick links');
+  assert.ok(html.includes('.ftc-wrap{width:100%;max-width:1180px'),'responsive layout rule');
 });
