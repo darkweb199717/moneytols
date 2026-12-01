@@ -6,8 +6,6 @@
 <script>if (window.top !== window.self) { window.top.location = window.self.location; }</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta name="google-adsense-account" content="ca-pub-7574125699858795"/>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7574125699858795" crossorigin="anonymous"></script>
 <script id="tols-theme-preload">
     (function(){
       try {
@@ -3044,6 +3042,16 @@
 /* Sponsor-only layout: the former advertisement sidebar is removed. */
 .ftc-calculator-layout { grid-template-columns:minmax(0,1fr); }
 .ftc-calculator-main { width:100%; min-width:0; }
+
+/* Adsterra banner placements: isolated from inputs, with reserved responsive space. */
+.tols-ad-slot { display:block; box-sizing:border-box; overflow:hidden; max-width:100%; margin:20px auto; text-align:center; }
+.tols-ad-slot--desktop-only { width:min(100%,728px); min-height:90px; }
+.tols-ad-slot--mobile { display:none; width:320px; min-height:50px; }
+@media(max-width:767px) {
+  .tols-ad-slot--desktop-only { display:none !important; }
+  .tols-ad-slot--mobile { display:block; }
+}
+@media print { .tols-ad-slot { display:none !important; } }
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
@@ -3112,6 +3120,9 @@
 <a data-page="hourly" href="#hourly">Hourly to salary calculator</a>
 </div>
 </header>
+<!-- Sponsored display advertising: separate from calculator controls -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90"></div>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3440,6 +3451,9 @@
 <p>Convert between hourly pay and annual salary. See weekly, biweekly, semi-monthly and monthly gross income before taxes.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>26</strong><span>pay periods / yr</span></div><div class="ftc-hero-fact"><strong>52</strong><span>weeks / yr</span></div><div class="ftc-hero-fact"><strong>2,080</strong><span>standard work hours</span></div></div>
 </header>
+<!-- Sponsored display advertising: separate from calculator controls -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-hourly"></div>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-hourly"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3583,6 +3597,9 @@
 <p>Work out the monthly payment on a car, personal or student loan, and see how much interest you will pay.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Amortized</strong><span>payment schedule</span></div><div class="ftc-hero-fact"><strong>Extra payments</strong><span>cut interest</span></div><div class="ftc-hero-fact"><strong>No sign-up</strong><span>always free</span></div></div>
 </header>
+<!-- Sponsored display advertising: separate from calculator controls -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-loan"></div>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-loan"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3729,6 +3746,9 @@
 <p>Estimate your full monthly housing payment, including principal, interest, property tax, insurance and PMI.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>PITI</strong><span>principal, interest, tax, insurance</span></div><div class="ftc-hero-fact"><strong>PMI</strong><span>when it applies</span></div><div class="ftc-hero-fact"><strong>Closing costs</strong><span>planned</span></div></div>
 </header>
+<!-- Sponsored display advertising: separate from calculator controls -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-mortgage"></div>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-mortgage"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3888,6 +3908,9 @@
 <p>See how an opening balance and regular monthly deposits can grow with compound interest.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Compound</strong><span>interest growth</span></div><div class="ftc-hero-fact"><strong>Monthly</strong><span>contributions</span></div><div class="ftc-hero-fact"><strong>Any horizon</strong><span>in years</span></div></div>
 </header>
+<!-- Sponsored display advertising: separate from calculator controls -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-savings"></div>
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--mobile" data-ad-key="ee7f5e00133cc62a2f77e100ab29de83" data-ad-w="320" data-ad-h="50" id="tols-ad-320x50-savings"></div>
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -4129,21 +4152,21 @@
 <h2 style="font-size:1.1rem;margin-bottom:14px">What we actually collect</h2>
 <ul style="color:var(--text-secondary);padding-left:22px">
 <li><strong>Technical data:</strong> hosting services may process IP addresses, request details, browser information, and security logs while delivering this website.</li>
-<li><strong>Cookies and local storage:</strong> our light/dark theme setting is stored in your browser. If enabled and permitted, Google advertising and other third parties may use cookies, IP addresses, or similar technologies to serve and measure ads.</li>
+<li><strong>Cookies and local storage:</strong> the site's light/dark theme preference is saved in your browser. Adsterra advertising may use cookies or similar technologies for advertising, measurement, or fraud prevention, subject to applicable consent requirements.</li>
 <li><strong>Anything you email us:</strong> we hold onto that conversation so we can respond and, where relevant, fix or improve a tool.</li>
 </ul>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Advertising and sponsored partner links</h2>
-<p style="color:var(--text-secondary)">MoneyTols has integrated Google AdSense Auto Ads (publisher ca-pub-7574125699858795); Google ads may appear only after Google approves the site and ad serving is enabled. Google and its partners may use cookies, web beacons, IP addresses, or similar identifiers for ad delivery, measurement, and personalization where permitted. Learn how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner sites policy</a>. We also display clearly labeled sponsored partner links. Following a partner link opens an independent website that may use its own cookies, redirects, and privacy practices. MoneyTols may earn compensation from qualifying visits or actions.</p>
+<p style="color:var(--text-secondary)">MoneyTols may display advertising banners provided by Adsterra on calculator pages, alongside clearly labeled sponsored partner links. Adsterra and partner destinations are third parties that may process technical data or use cookies or other identifiers under their own privacy practices. We may earn compensation from advertising impressions, clicks, or qualifying partner actions. Sponsored links lead to external sites and can redirect to other destinations.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Other services we use</h2>
-<p style="color:var(--text-secondary)">We rely on external providers for hosting, web fonts, and chart resources, and may use Google AdSense for ads. These providers may process technical request data when your browser loads their services. Sponsored destination websites are operated independently of MoneyTols.</p>
+<p style="color:var(--text-secondary)">We rely on external providers for hosting, web fonts, charts, and Adsterra advertising. These providers may process technical request data when your browser loads their services. Sponsored destination websites are independently operated.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Your control over this</h2>
-<p style="color:var(--text-secondary)">You may manage or block cookies and clear local storage in your browser settings; your saved theme preference may reset. Where required, consent choices for Google advertising must be provided through a certified consent management platform.</p>
+<p style="color:var(--text-secondary)">You can manage or block cookies and clear local storage in your browser; your saved theme preference may reset. Some third-party advertising functionality may depend on your settings and applicable consent choices.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">If this policy changes</h2>
@@ -4302,6 +4325,86 @@
         privacy:"Privacy Policy | MoneyTols",
         terms:"Terms of Use | MoneyTols"
       };
+      function slotIsShown(slot){
+        return slot.getClientRects().length>0 && window.getComputedStyle(slot).visibility!=="hidden";
+      }
+      function loadAdSlot(slot){
+        if(slot.dataset.adLoaded) return;
+        if(!slotIsShown(slot)) return;
+        slot.dataset.adLoaded="1";
+        var key=slot.getAttribute("data-ad-key");
+        if(!key) return;
+        if(slot.hasAttribute("data-ad-native")){
+          var container=slot.querySelector(".tols-native-container");
+          /* The network script finds its container with getElementById("container-"+key), so the id must exist on exactly one element at a time. Release it from any other page's slot first. */
+          document.querySelectorAll('[id="container-'+key+'"]').forEach(function(o){ if(o!==container) o.removeAttribute("id"); });
+          if(container) container.id="container-"+key;
+          var s=document.createElement("script");
+          s.async=true; s.dataset.cfasync="false";
+          s.src="https://gigglehiccup.com/"+key+"/invoke.js";
+          slot.appendChild(s);
+          return;
+        }
+        adQueue.push(slot);
+        runAdQueue();
+      }
+      var adQueue=[], adBusy=false;
+      function runAdQueue(){
+        if(adBusy) return;
+        var slot=adQueue.shift();
+        if(!slot) return;
+        adBusy=true;
+        var key=slot.getAttribute("data-ad-key");
+        var w=parseInt(slot.getAttribute("data-ad-w"),10)||(slot.id.indexOf("728")>-1?728:slot.id.indexOf("320")>-1?320:slot.id.indexOf("160")>-1?160:300);
+        var h=parseInt(slot.getAttribute("data-ad-h"),10)||(slot.id.indexOf("728")>-1?90:slot.id.indexOf("320")>-1?50:slot.id.indexOf("160")>-1?600:250);
+        var done=false;
+        function next(){ if(done) return; done=true; adBusy=false; runAdQueue(); }
+        var sOpts=document.createElement("script");
+        sOpts.text="window.atOptions={key:'"+key+"',format:'iframe',height:"+h+",width:"+w+",params:{}};";
+        slot.appendChild(sOpts);
+        var s2=document.createElement("script");
+        s2.src="https://gigglehiccup.com/"+key+"/invoke.js";
+        s2.onload=s2.onerror=function(){ setTimeout(next,50); };
+        slot.appendChild(s2);
+        setTimeout(next,4000);
+      }
+      function loadPageAds(name){
+        var page=document.getElementById("page-"+name);
+        if(!page) return;
+        page.querySelectorAll("[data-ad-key]").forEach(watchSlot);
+      }
+      /* Ad loading strategy:
+         - Load slots already inside the viewport immediately on page open/switch.
+         - Start loading off-screen slots early, before visitors scroll to them.
+         - Only inspect the currently active page, avoiding requests for hidden sections.
+      */
+      var adObserver=null;
+      if("IntersectionObserver" in window){
+        adObserver=new IntersectionObserver(function(entries){
+          entries.forEach(function(entry){
+            if(entry.isIntersecting && slotIsShown(entry.target)){
+              adObserver.unobserve(entry.target);
+              loadAdSlot(entry.target);
+            }
+          });
+        },{rootMargin:"800px 0px"});
+      }
+      function isInViewport(slot){
+        var rect=slot.getBoundingClientRect();
+        return rect.bottom>0 && rect.top<=(window.innerHeight || document.documentElement.clientHeight);
+      }
+      function watchSlot(slot){
+        if(slot.dataset.adLoaded) return;
+        if(!slotIsShown(slot)) return;
+        /* Don't wait for an observer callback for ads visible on the first screen. */
+        if(isInViewport(slot)){
+          if(adObserver) adObserver.unobserve(slot);
+          loadAdSlot(slot);
+          return;
+        }
+        if(adObserver) adObserver.observe(slot);
+        else loadAdSlot(slot);
+      }
       function showPage(name){
         if(pages.indexOf(name)===-1) name="calculator";
         pages.forEach(function(p){
@@ -4316,6 +4419,7 @@
           if(a.getAttribute("data-page")===name){a.setAttribute("aria-current","page");}
           else{a.removeAttribute("aria-current");}
         });
+        loadPageAds(name);
         window.scrollTo(0,0);
       }
       document.querySelectorAll("[data-page]").forEach(function(a){
@@ -4325,6 +4429,10 @@
           history.pushState(null,"","#"+name);
           showPage(name);
         });
+      });
+      window.addEventListener("resize",function(){
+        var page=document.querySelector(".ftc-page.active");
+        if(page)page.querySelectorAll("[data-ad-key]").forEach(watchSlot);
       });
       window.addEventListener("popstate",function(){
         showPage(location.hash.replace("#",""));
