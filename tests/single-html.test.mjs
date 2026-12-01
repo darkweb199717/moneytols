@@ -6,13 +6,14 @@ import vm from 'node:vm';
 const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const sitemap=fs.readFileSync(new URL('../sitemap.xml',import.meta.url),'utf8');
 const robots=fs.readFileSync(new URL('../robots.txt',import.meta.url),'utf8');
-const pages=['consolidation','refinance','business','equity','insurance','about','contact','privacy','terms'];
+const pages=['consolidation','refinance','business','equity','insurance','calculator','hourly','loan','mortgage','savings','about','contact','privacy','terms'];
 test('single HTML structure, content, and sitemap',()=>{
   assert.match(html,/^<!DOCTYPE html>/);
   assert.equal((html.match(/<html\b/g)||[]).length,1);
   for(const p of pages) assert.ok(html.includes('id="page-'+p+'"'),p);
   assert.equal((html.match(/<h1 id="moneytols-home-title"/g)||[]).length,1);
-  assert.match(html,/Free Finance Calculators for Loans, Mortgages and Insurance/);
+  assert.equal((html.match(/<div class="ftc-page(?: active)?" id="page-/g)||[]).length,14,'all ten calculators and four informational sections');
+  assert.match(html,/10 Free Finance Calculators for Tax, Loans, Mortgages and Savings/);
   assert.match(html,/rel="canonical"|rel="canonical"\s*\/>/);
   assert.ok(sitemap.includes('<loc>https://moneytols.com/</loc>'));
   assert.equal((sitemap.match(/<url>/g)||[]).length,1);
