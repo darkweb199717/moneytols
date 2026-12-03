@@ -3092,6 +3092,20 @@
 </button>
 </nav>
 <main id="main" tabindex="-1">
+<!-- Adsterra 728x90_1: original publisher code, once per document. Desktop only. -->
+<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" id="tols-ad-728x90">
+<script>
+  atOptions = {
+    'key' : 'de92a391780c180a5e472f0280631943',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/de92a391780c180a5e472f0280631943"></script>
+</div>
+
 <!-- ===== CALCULATOR PAGE ===== -->
 <div class="ftc-page active" id="page-calculator">
 <!-- ===== B. VISIBLE BREADCRUMB ===== -->
@@ -3118,8 +3132,7 @@
 <a data-page="hourly" href="#hourly">Hourly to salary calculator</a>
 </div>
 </header>
-<!-- Sponsored display advertising: separate from calculator controls -->
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90"></div>
+
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3448,8 +3461,7 @@
 <p>Convert between hourly pay and annual salary. See weekly, biweekly, semi-monthly and monthly gross income before taxes.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>26</strong><span>pay periods / yr</span></div><div class="ftc-hero-fact"><strong>52</strong><span>weeks / yr</span></div><div class="ftc-hero-fact"><strong>2,080</strong><span>standard work hours</span></div></div>
 </header>
-<!-- Sponsored display advertising: separate from calculator controls -->
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-hourly"></div>
+
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3593,8 +3605,7 @@
 <p>Work out the monthly payment on a car, personal or student loan, and see how much interest you will pay.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Amortized</strong><span>payment schedule</span></div><div class="ftc-hero-fact"><strong>Extra payments</strong><span>cut interest</span></div><div class="ftc-hero-fact"><strong>No sign-up</strong><span>always free</span></div></div>
 </header>
-<!-- Sponsored display advertising: separate from calculator controls -->
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-loan"></div>
+
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3741,8 +3752,7 @@
 <p>Estimate your full monthly housing payment, including principal, interest, property tax, insurance and PMI.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>PITI</strong><span>principal, interest, tax, insurance</span></div><div class="ftc-hero-fact"><strong>PMI</strong><span>when it applies</span></div><div class="ftc-hero-fact"><strong>Closing costs</strong><span>planned</span></div></div>
 </header>
-<!-- Sponsored display advertising: separate from calculator controls -->
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-mortgage"></div>
+
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -3902,8 +3912,7 @@
 <p>See how an opening balance and regular monthly deposits can grow with compound interest.</p>
 <div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Compound</strong><span>interest growth</span></div><div class="ftc-hero-fact"><strong>Monthly</strong><span>contributions</span></div><div class="ftc-hero-fact"><strong>Any horizon</strong><span>in years</span></div></div>
 </header>
-<!-- Sponsored display advertising: separate from calculator controls -->
-<div aria-label="Advertisement" class="tols-ad-slot tols-ad-slot--desktop-only" data-ad-key="de92a391780c180a5e472f0280631943" data-ad-w="728" data-ad-h="90" id="tols-ad-728x90-savings"></div>
+
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
 <div class="ftc-grid">
@@ -4318,87 +4327,6 @@
         privacy:"Privacy Policy | MoneyTols",
         terms:"Terms of Use | MoneyTols"
       };
-      function slotIsShown(slot){
-        return slot.getClientRects().length>0 && window.getComputedStyle(slot).visibility!=="hidden";
-      }
-      function loadAdSlot(slot){
-        if(slot.dataset.adLoaded) return;
-        if(!slotIsShown(slot)) return;
-        slot.dataset.adLoaded="1";
-        var key=slot.getAttribute("data-ad-key");
-        if(!key) return;
-        if(slot.hasAttribute("data-ad-native")){
-          var container=slot.querySelector(".tols-native-container");
-          /* The network script finds its container with getElementById("container-"+key), so the id must exist on exactly one element at a time. Release it from any other page's slot first. */
-          document.querySelectorAll('[id="container-'+key+'"]').forEach(function(o){ if(o!==container) o.removeAttribute("id"); });
-          if(container) container.id="container-"+key;
-          var s=document.createElement("script");
-          s.async=true; s.dataset.cfasync="false";
-          s.src="https://gigglehiccup.com/"+key+"/invoke.js";
-          slot.appendChild(s);
-          return;
-        }
-        adQueue.push(slot);
-        runAdQueue();
-      }
-      var adQueue=[], adBusy=false;
-      function runAdQueue(){
-        if(adBusy) return;
-        var slot=adQueue.shift();
-        if(!slot) return;
-        adBusy=true;
-        var key=slot.getAttribute("data-ad-key");
-        var w=parseInt(slot.getAttribute("data-ad-w"),10)||(slot.id.indexOf("728")>-1?728:slot.id.indexOf("320")>-1?320:slot.id.indexOf("160")>-1?160:300);
-        var h=parseInt(slot.getAttribute("data-ad-h"),10)||(slot.id.indexOf("728")>-1?90:slot.id.indexOf("320")>-1?50:slot.id.indexOf("160")>-1?600:250);
-        var done=false;
-        function next(){ if(done) return; done=true; adBusy=false; runAdQueue(); }
-        var sOpts=document.createElement("script");
-        sOpts.text="window.atOptions={key:'"+key+"',format:'iframe',height:"+h+",width:"+w+",params:{}};";
-        slot.appendChild(sOpts);
-        var s2=document.createElement("script");
-        s2.src="https://bauval.org/22/"+key;
-        s2.setAttribute("data-cfasync","false");
-        s2.onload=s2.onerror=function(){ setTimeout(next,50); };
-        slot.appendChild(s2);
-        setTimeout(next,4000);
-      }
-      function loadPageAds(name){
-        var page=document.getElementById("page-"+name);
-        if(!page) return;
-        page.querySelectorAll("[data-ad-key]").forEach(watchSlot);
-      }
-      /* Ad loading strategy:
-         - Load slots already inside the viewport immediately on page open/switch.
-         - Start loading off-screen slots early, before visitors scroll to them.
-         - Only inspect the currently active page, avoiding requests for hidden sections.
-      */
-      var adObserver=null;
-      if("IntersectionObserver" in window){
-        adObserver=new IntersectionObserver(function(entries){
-          entries.forEach(function(entry){
-            if(entry.isIntersecting && slotIsShown(entry.target)){
-              adObserver.unobserve(entry.target);
-              loadAdSlot(entry.target);
-            }
-          });
-        },{rootMargin:"800px 0px"});
-      }
-      function isInViewport(slot){
-        var rect=slot.getBoundingClientRect();
-        return rect.bottom>0 && rect.top<=(window.innerHeight || document.documentElement.clientHeight);
-      }
-      function watchSlot(slot){
-        if(slot.dataset.adLoaded) return;
-        if(!slotIsShown(slot)) return;
-        /* Don't wait for an observer callback for ads visible on the first screen. */
-        if(isInViewport(slot)){
-          if(adObserver) adObserver.unobserve(slot);
-          loadAdSlot(slot);
-          return;
-        }
-        if(adObserver) adObserver.observe(slot);
-        else loadAdSlot(slot);
-      }
       function showPage(name){
         if(pages.indexOf(name)===-1) name="calculator";
         pages.forEach(function(p){
@@ -4413,7 +4341,7 @@
           if(a.getAttribute("data-page")===name){a.setAttribute("aria-current","page");}
           else{a.removeAttribute("aria-current");}
         });
-        loadPageAds(name);
+
         window.scrollTo(0,0);
       }
       document.querySelectorAll("[data-page]").forEach(function(a){
@@ -4423,10 +4351,6 @@
           history.pushState(null,"","#"+name);
           showPage(name);
         });
-      });
-      window.addEventListener("resize",function(){
-        var page=document.querySelector(".ftc-page.active");
-        if(page)page.querySelectorAll("[data-ad-key]").forEach(watchSlot);
       });
       window.addEventListener("popstate",function(){
         showPage(location.hash.replace("#",""));
