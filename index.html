@@ -3048,6 +3048,11 @@
 .tols-display-ad{width:728px;max-width:100%;min-height:90px;margin:18px auto 26px;text-align:center;overflow:hidden}
 @media(max-width:767px){.tols-display-ad{display:none}}
 @media print{.tols-display-ad{display:none!important}}
+
+/* Ad zones are located after headings and content, away from calculator inputs. */
+.ftc-page > .tols-display-ad { max-width:calc(100% - 32px); margin:22px auto 30px; }
+.ftc-page > .ftc-sponsored-bar { max-width:1120px; width:calc(100% - 32px); margin:30px auto 38px; box-sizing:border-box; }
+@media(max-width:767px) { .ftc-page > .tols-display-ad { display:none !important; } .ftc-page > .ftc-sponsored-bar { margin:22px auto 28px; } }
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
@@ -3090,20 +3095,6 @@
 </button>
 </nav>
 <main id="main" tabindex="-1">
-<!-- Adsterra 728 x 90 display banner: single original publisher placement -->
-<div class="tols-display-ad" role="complementary" aria-label="Advertisement">
-<script>
-  atOptions = {
-    'key' : 'de92a391780c180a5e472f0280631943',
-    'format' : 'iframe',
-    'height' : 90,
-    'width' : 728,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/de92a391780c180a5e472f0280631943"></script>
-</div>
-
 <!-- ===== CALCULATOR PAGE ===== -->
 <div class="ftc-page active" id="page-calculator">
 <!-- ===== B. VISIBLE BREADCRUMB ===== -->
@@ -3130,27 +3121,21 @@
 <a data-page="hourly" href="#hourly">Hourly to salary calculator</a>
 </div>
 </header>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
+<!-- Adsterra 728 x 90 display banner: single original publisher placement -->
+<div class="tols-display-ad" role="complementary" aria-label="Advertisement">
+<script>
+  atOptions = {
+    'key' : 'de92a391780c180a5e472f0280631943',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/de92a391780c180a5e472f0280631943"></script>
 </div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
+
+
 
 
 <div class="ftc-calculator-layout">
@@ -3442,24 +3427,6 @@
 </div>
 </section>
 
-</div>
-<!-- ===== HOURLY PAGE ===== -->
-<div class="ftc-page" id="page-hourly">
-
-<header class="ftc-hero">
-<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
-<ol>
-<li><a href="/">Home</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page">Hourly to Salary Calculator</li>
-</ol>
-</nav>
-
-<div class="ftc-badge">Salary &amp; pay</div>
-<h1>Hourly to Salary Calculator</h1>
-<p>Convert between hourly pay and annual salary. See weekly, biweekly, semi-monthly and monthly gross income before taxes.</p>
-<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>26</strong><span>pay periods / yr</span></div><div class="ftc-hero-fact"><strong>52</strong><span>weeks / yr</span></div><div class="ftc-hero-fact"><strong>2,080</strong><span>standard work hours</span></div></div>
-</header>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -3481,6 +3448,25 @@
 </a>
 </div>
 </section>
+</div>
+<!-- ===== HOURLY PAGE ===== -->
+<div class="ftc-page" id="page-hourly">
+
+<header class="ftc-hero">
+<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li aria-hidden="true">›</li>
+<li aria-current="page">Hourly to Salary Calculator</li>
+</ol>
+</nav>
+
+<div class="ftc-badge">Salary &amp; pay</div>
+<h1>Hourly to Salary Calculator</h1>
+<p>Convert between hourly pay and annual salary. See weekly, biweekly, semi-monthly and monthly gross income before taxes.</p>
+<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>26</strong><span>pay periods / yr</span></div><div class="ftc-hero-fact"><strong>52</strong><span>weeks / yr</span></div><div class="ftc-hero-fact"><strong>2,080</strong><span>standard work hours</span></div></div>
+</header>
+
 
 
 <div class="ftc-calculator-layout">
@@ -3587,24 +3573,6 @@
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
 </div>
 </section>
-</div>
-<!-- ===== LOAN PAGE ===== -->
-<div class="ftc-page" id="page-loan">
-
-<header class="ftc-hero">
-<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
-<ol>
-<li><a href="/">Home</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page">Loan Payment Calculator</li>
-</ol>
-</nav>
-
-<div class="ftc-badge">Loans</div>
-<h1>Loan Payment Calculator</h1>
-<p>Work out the monthly payment on a car, personal or student loan, and see how much interest you will pay.</p>
-<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Amortized</strong><span>payment schedule</span></div><div class="ftc-hero-fact"><strong>Extra payments</strong><span>cut interest</span></div><div class="ftc-hero-fact"><strong>No sign-up</strong><span>always free</span></div></div>
-</header>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -3626,6 +3594,25 @@
 </a>
 </div>
 </section>
+</div>
+<!-- ===== LOAN PAGE ===== -->
+<div class="ftc-page" id="page-loan">
+
+<header class="ftc-hero">
+<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li aria-hidden="true">›</li>
+<li aria-current="page">Loan Payment Calculator</li>
+</ol>
+</nav>
+
+<div class="ftc-badge">Loans</div>
+<h1>Loan Payment Calculator</h1>
+<p>Work out the monthly payment on a car, personal or student loan, and see how much interest you will pay.</p>
+<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Amortized</strong><span>payment schedule</span></div><div class="ftc-hero-fact"><strong>Extra payments</strong><span>cut interest</span></div><div class="ftc-hero-fact"><strong>No sign-up</strong><span>always free</span></div></div>
+</header>
+
 
 
 <div class="ftc-calculator-layout">
@@ -3735,24 +3722,6 @@
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
 </div>
 </section>
-</div>
-<!-- ===== MORTGAGE PAGE ===== -->
-<div class="ftc-page" id="page-mortgage">
-
-<header class="ftc-hero">
-<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
-<ol>
-<li><a href="/">Home</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page">Mortgage Payment Calculator</li>
-</ol>
-</nav>
-
-<div class="ftc-badge">Home buying</div>
-<h1>Mortgage Payment Calculator</h1>
-<p>Estimate your full monthly housing payment, including principal, interest, property tax, insurance and PMI.</p>
-<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>PITI</strong><span>principal, interest, tax, insurance</span></div><div class="ftc-hero-fact"><strong>PMI</strong><span>when it applies</span></div><div class="ftc-hero-fact"><strong>Closing costs</strong><span>planned</span></div></div>
-</header>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -3774,6 +3743,25 @@
 </a>
 </div>
 </section>
+</div>
+<!-- ===== MORTGAGE PAGE ===== -->
+<div class="ftc-page" id="page-mortgage">
+
+<header class="ftc-hero">
+<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li aria-hidden="true">›</li>
+<li aria-current="page">Mortgage Payment Calculator</li>
+</ol>
+</nav>
+
+<div class="ftc-badge">Home buying</div>
+<h1>Mortgage Payment Calculator</h1>
+<p>Estimate your full monthly housing payment, including principal, interest, property tax, insurance and PMI.</p>
+<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>PITI</strong><span>principal, interest, tax, insurance</span></div><div class="ftc-hero-fact"><strong>PMI</strong><span>when it applies</span></div><div class="ftc-hero-fact"><strong>Closing costs</strong><span>planned</span></div></div>
+</header>
+
 
 
 <div class="ftc-calculator-layout">
@@ -3896,24 +3884,6 @@
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
 </div>
 </section>
-</div>
-<!-- ===== SAVINGS PAGE ===== -->
-<div class="ftc-page" id="page-savings">
-
-<header class="ftc-hero">
-<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
-<ol>
-<li><a href="/">Home</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page">Savings Growth Calculator</li>
-</ol>
-</nav>
-
-<div class="ftc-badge">Savings &amp; investing</div>
-<h1>Savings Growth Calculator</h1>
-<p>See how an opening balance and regular monthly deposits can grow with compound interest.</p>
-<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Compound</strong><span>interest growth</span></div><div class="ftc-hero-fact"><strong>Monthly</strong><span>contributions</span></div><div class="ftc-hero-fact"><strong>Any horizon</strong><span>in years</span></div></div>
-</header>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -3935,6 +3905,25 @@
 </a>
 </div>
 </section>
+</div>
+<!-- ===== SAVINGS PAGE ===== -->
+<div class="ftc-page" id="page-savings">
+
+<header class="ftc-hero">
+<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li aria-hidden="true">›</li>
+<li aria-current="page">Savings Growth Calculator</li>
+</ol>
+</nav>
+
+<div class="ftc-badge">Savings &amp; investing</div>
+<h1>Savings Growth Calculator</h1>
+<p>See how an opening balance and regular monthly deposits can grow with compound interest.</p>
+<div class="ftc-hero-facts"><div class="ftc-hero-fact"><strong>Compound</strong><span>interest growth</span></div><div class="ftc-hero-fact"><strong>Monthly</strong><span>contributions</span></div><div class="ftc-hero-fact"><strong>Any horizon</strong><span>in years</span></div></div>
+</header>
+
 
 
 <div class="ftc-calculator-layout">
@@ -4037,6 +4026,27 @@
 <a class="ftc-calc-tile" data-page="mortgage" href="#mortgage"><strong>Mortgage payment calculator</strong><span>Estimate a full monthly payment with taxes, insurance and PMI.</span></a>
 </div>
 </section>
+<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
+<div class="ftc-sponsored-label">
+<span aria-hidden="true" class="ftc-sponsored-dot"></span>
+<span>Sponsored</span>
+</div>
+<div class="ftc-sponsored-copy">
+<strong>Featured offers</strong>
+<span>Explore a few offers from our partners.</span>
+</div>
+<div class="ftc-sponsored-actions">
+<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
+<span>Check this offer</span><span aria-hidden="true">→</span>
+</a>
+<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
+<span>See another offer</span><span aria-hidden="true">→</span>
+</a>
+<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
+<span>More offers</span><span aria-hidden="true">→</span>
+</a>
+</div>
+</section>
 </div>
 <!-- ===== ABOUT PAGE ===== -->
 <div class="ftc-page" id="page-about">
@@ -4053,6 +4063,18 @@
 <h1>About Us</h1>
 <p>Practical, free calculators for the money questions you actually have.</p>
 </header>
+
+
+<div class="ftc-calculator-layout">
+<div class="ftc-calculator-main">
+<section class="ftc-card" style="margin-top:20px">
+<p style="color:var(--text-secondary)">MoneyTols started with a simple idea: figuring out your taxes, your paycheck, or a loan payment shouldn't mean downloading a spreadsheet or booking a call with someone. It should take thirty seconds, right in your browser.</p>
+<p style="color:var(--text-secondary)">That's what we build — a growing set of calculators covering federal income tax, take-home pay, loans, and more. Type in your numbers and watch the results update live, with a breakdown that actually explains what you're looking at, not just a final figure.</p>
+<p style="color:var(--text-secondary)">We keep every tool current with the latest IRS figures, rates, and thresholds, and we're constantly refining the calculations based on feedback from people using them.</p>
+<p style="color:var(--text-secondary);margin-bottom:0">One thing we're not: a substitute for a CPA, financial planner, or attorney. Think of MoneyTols as a fast, free first step — the place you get a solid estimate before talking numbers with a professional.</p>
+</section>
+</div>
+</div>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -4074,17 +4096,6 @@
 </a>
 </div>
 </section>
-
-<div class="ftc-calculator-layout">
-<div class="ftc-calculator-main">
-<section class="ftc-card" style="margin-top:20px">
-<p style="color:var(--text-secondary)">MoneyTols started with a simple idea: figuring out your taxes, your paycheck, or a loan payment shouldn't mean downloading a spreadsheet or booking a call with someone. It should take thirty seconds, right in your browser.</p>
-<p style="color:var(--text-secondary)">That's what we build — a growing set of calculators covering federal income tax, take-home pay, loans, and more. Type in your numbers and watch the results update live, with a breakdown that actually explains what you're looking at, not just a final figure.</p>
-<p style="color:var(--text-secondary)">We keep every tool current with the latest IRS figures, rates, and thresholds, and we're constantly refining the calculations based on feedback from people using them.</p>
-<p style="color:var(--text-secondary);margin-bottom:0">One thing we're not: a substitute for a CPA, financial planner, or attorney. Think of MoneyTols as a fast, free first step — the place you get a solid estimate before talking numbers with a professional.</p>
-</section>
-</div>
-</div>
 </div>
 <!-- ===== CONTACT PAGE ===== -->
 <div class="ftc-page" id="page-contact">
@@ -4101,6 +4112,18 @@
 <h1>Get in Touch</h1>
 <p>Spotted a bug, have an idea for a new calculator, or just want to say hi? Send it over.</p>
 </header>
+
+
+<div class="ftc-calculator-layout">
+<div class="ftc-calculator-main">
+<section class="ftc-card" style="margin-top:20px">
+<p style="color:var(--text-secondary)"><strong>Email us at:</strong> <a href="mailto:support@moneytols.com" style="color:var(--brand);font-weight:700;text-decoration:none">support@moneytols.com</a></p>
+<p style="color:var(--text-secondary)">We read every message and typically get back to you within 1–2 business days.</p>
+<p style="color:var(--text-secondary)">Quick check first: the FAQ under each calculator usually answers "how is this calculated?" type questions, so take a peek there if that's what's on your mind.</p>
+<p style="color:var(--text-secondary);margin-bottom:0">Reporting a calculation that looks off? Tell us which calculator, the numbers you entered, and what you expected to see instead — that's the fastest way for us to track it down.</p>
+</section>
+</div>
+</div>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -4122,17 +4145,6 @@
 </a>
 </div>
 </section>
-
-<div class="ftc-calculator-layout">
-<div class="ftc-calculator-main">
-<section class="ftc-card" style="margin-top:20px">
-<p style="color:var(--text-secondary)"><strong>Email us at:</strong> <a href="mailto:support@moneytols.com" style="color:var(--brand);font-weight:700;text-decoration:none">support@moneytols.com</a></p>
-<p style="color:var(--text-secondary)">We read every message and typically get back to you within 1–2 business days.</p>
-<p style="color:var(--text-secondary)">Quick check first: the FAQ under each calculator usually answers "how is this calculated?" type questions, so take a peek there if that's what's on your mind.</p>
-<p style="color:var(--text-secondary);margin-bottom:0">Reporting a calculation that looks off? Tell us which calculator, the numbers you entered, and what you expected to see instead — that's the fastest way for us to track it down.</p>
-</section>
-</div>
-</div>
 </div>
 <!-- ===== PRIVACY PAGE ===== -->
 <div class="ftc-page" id="page-privacy">
@@ -4149,27 +4161,7 @@
 <h1>Privacy Policy</h1>
 <p>What we collect, why, and the choices you have. Last updated December 2026.</p>
 </header>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
+
 
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
@@ -4207,22 +4199,6 @@
 </section>
 </div>
 </div>
-</div>
-<!-- ===== TERMS PAGE ===== -->
-<div class="ftc-page" id="page-terms">
-
-<header class="ftc-hero">
-<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
-<ol>
-<li><a href="/">Home</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page">Terms of Use</li>
-</ol>
-</nav>
-
-<h1>Terms of Use</h1>
-<p>The ground rules for using MoneyTols. Last updated December 2026.</p>
-</header>
 <section aria-label="Sponsored offers" class="ftc-sponsored-bar">
 <div class="ftc-sponsored-label">
 <span aria-hidden="true" class="ftc-sponsored-dot"></span>
@@ -4244,6 +4220,23 @@
 </a>
 </div>
 </section>
+</div>
+<!-- ===== TERMS PAGE ===== -->
+<div class="ftc-page" id="page-terms">
+
+<header class="ftc-hero">
+<nav aria-label="Breadcrumb" class="ftc-breadcrumb">
+<ol>
+<li><a href="/">Home</a></li>
+<li aria-hidden="true">›</li>
+<li aria-current="page">Terms of Use</li>
+</ol>
+</nav>
+
+<h1>Terms of Use</h1>
+<p>The ground rules for using MoneyTols. Last updated December 2026.</p>
+</header>
+
 
 <div class="ftc-calculator-layout">
 <div class="ftc-calculator-main">
@@ -4281,6 +4274,27 @@
 </section>
 </div>
 </div>
+<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
+<div class="ftc-sponsored-label">
+<span aria-hidden="true" class="ftc-sponsored-dot"></span>
+<span>Sponsored</span>
+</div>
+<div class="ftc-sponsored-copy">
+<strong>Featured offers</strong>
+<span>Explore a few offers from our partners.</span>
+</div>
+<div class="ftc-sponsored-actions">
+<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
+<span>Check this offer</span><span aria-hidden="true">→</span>
+</a>
+<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
+<span>See another offer</span><span aria-hidden="true">→</span>
+</a>
+<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
+<span>More offers</span><span aria-hidden="true">→</span>
+</a>
+</div>
+</section>
 </div>
 </main>
 <footer class="ftc-footer">
