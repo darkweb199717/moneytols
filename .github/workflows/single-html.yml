@@ -31,5 +31,5 @@ jobs:
           assert.ok(robots.includes('Sitemap: https://moneytols.com/sitemap.xml'));
           console.log('Website file and basic HTML checks passed.');
           NODE
-      - name: Validate inline JavaScript and JSON-LD
-        run: node --test --test-name-pattern="inline scripts compile, and JSON-LD validates" tests/single-html.test.mjs
+      - name: Run full MoneyTols regression suite
+        run: node --test tests/single-html.test.mjs
