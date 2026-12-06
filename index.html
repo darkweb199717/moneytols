@@ -3007,6 +3007,21 @@
 /* Responsive sponsored placements */
 .ftc-page > .ftc-sponsored-bar { max-width:1120px; width:calc(100% - 32px); margin:30px auto 38px; box-sizing:border-box; }
 @media(max-width:767px) { .ftc-page > .ftc-sponsored-bar { margin:22px auto 28px; } }
+
+/* Small-screen sponsored offers and keyboard access. */
+@media (max-width: 640px) {
+  .ftc-page > .ftc-sponsored-bar { width: calc(100% - 24px); max-width: 100%; padding: 14px; flex-direction: column; align-items: stretch; gap: 12px; }
+  .ftc-sponsored-actions { flex-wrap: wrap; width: 100%; }
+  .ftc-sponsored-btn { min-height: 44px; flex: 1 1 125px; white-space: normal; text-align: center; line-height: 1.3; }
+  .ftc-wrap img { max-width: 100%; height: auto; }
+}
+.ftc-sponsored-btn:focus-visible,
+.ftc-topnav a:focus-visible,
+.ftc-hero-chips a:focus-visible { outline: 3px solid var(--brand, #4f46e5); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .ftc-sponsored-btn, .ftc-sponsored-btn span { transition: none !important; }
+  .ftc-sponsored-btn:hover { transform: none; }
+}
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
 <meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
