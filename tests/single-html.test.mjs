@@ -19,7 +19,7 @@ function extractFunction(name){
     if(quote){
       if(escape) escape=false; else if(c==='\\') escape=true; else if(c===quote) quote='';
     }else{
-      if(c==='"'||c==="'"||c==='\`')quote=c;
+      if(c==='"'||c==="'"||c==='`')quote=c;
       else if(c==='{')depth++;
       else if(c==='}'&&--depth===0)return html.slice(start,i+1);
     }
@@ -46,7 +46,7 @@ function mockCalc(name,inputs){
 function amount(map,id){return Number(String(map.get(id)||'').replace(/[^0-9.-]/g,''));}
 test('single HTML routes, metadata and sitemap',()=>{
   assert.match(html,/^<!DOCTYPE html>/i);
-  assert.equal((html.match(/<html\\b/g)||[]).length,1);
+  assert.equal((html.match(/<html\b/g)||[]).length,1);
   for(const p of pages)assert.ok(html.includes('id="page-'+p+'"'),'page '+p);
   assert.match(html,/<main id="main"/);
   assert.match(html,/href="#main" id="tols-skip-link"/);
@@ -79,15 +79,15 @@ test('referenced images and brand assets exist',()=>{
   assert.ok(html.includes('moneytols-og-image.svg'));
 });
 test('inline JavaScript and JSON-LD compile',()=>{
-  for(const script of html.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/g)){
+  for(const script of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)){
     if(script[0].includes('application/ld+json'))JSON.parse(script[1]);
     else if(script[1].trim())new vm.Script(script[1]);
   }
 });
 test('income tax 2026 brackets and deductions including boundary values',()=>{
-  const bracketAssignment=html.match(/var BRACKETS = (\\{[\\s\\S]*?\\});/);
+  const bracketAssignment=html.match(/var BRACKETS = (\{[\s\S]*?\});/);
   assert.ok(bracketAssignment,'actual tax schedule');
-  const stdAssignment=html.match(/var STD = (\\{[^;]+\\});/);
+  const stdAssignment=html.match(/var STD = (\{[^;]+\});/);
   assert.ok(stdAssignment,'standard deductions');
   const run=(amount,status)=>vm.runInNewContext('var BRACKETS='+bracketAssignment[1]+';'+extractFunction('bracketTax')+';bracketTax('+amount+',"'+status+'")',{Math,Number},{timeout:2000}).tax;
   assert.equal(run(0,'single'),0);
@@ -100,8 +100,8 @@ test('income tax 2026 brackets and deductions including boundary values',()=>{
   assert.equal(std.single,16100);assert.equal(std.mfj,32200);assert.equal(std.hoh,24150);
 });
 test('FICA wage base, Medicare threshold, additional Medicare edge',()=>{
-  assert.match(html,/SS_WAGE_BASE = 184500, SS_RATE = \\.062, MC_RATE = \\.0145, MC_SURTAX = \\.009/);
-  const ssFormula=html.match(/var ficaWages=Math.max\\(0,gross-ficaEx\\);\\s*var ss=([^;]+);\\s*var mc=([^;]+);/);
+  assert.match(html,/SS_WAGE_BASE = 184500, SS_RATE = \.062, MC_RATE = \.0145, MC_SURTAX = \.009/);
+  const ssFormula=html.match(/var ficaWages=Math.max\(0,gross-ficaEx\);\s*var ss=([^;]+);\s*var mc=([^;]+);/);
   assert.ok(ssFormula,'actual FICA formulas');
   const calc=(gross,status='single',ficaEx=0)=>vm.runInNewContext('var SS_WAGE_BASE=184500,SS_RATE=.062,MC_RATE=.0145,MC_SURTAX=.009,MEDICARE_THRESHOLD={single:200000,mfj:250000,mfs:125000,hoh:200000};var gross='+gross+',ficaEx='+ficaEx+',status="'+status+'";var ficaWages=Math.max(0,gross-ficaEx);var ss='+ssFormula[1]+';var mc='+ssFormula[2]+';({ss,mc})',{Math});
   const a=calc(100000);assert.ok(Math.abs(a.ss-6200)<1e-7);assert.ok(Math.abs(a.mc-1450)<1e-7);
