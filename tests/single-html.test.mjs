@@ -19,7 +19,7 @@ function extractFunction(name){
     if(lineComment){if(ch==='\\n')lineComment=false;continue;}
     if(blockComment){if(ch==='*'&&next==='/'){blockComment=false;i++;}continue;}
     if(quote){
-      if(escape) escape=false; else if(ch==='\\\\') escape=true; else if(ch===quote) quote='';
+      if(escape) escape=false; else if(ch==='\\') escape=true; else if(ch===quote) quote='';
       continue;
     }
     if(ch==='/'&&next==='/'){lineComment=true;i++;continue;}
