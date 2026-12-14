@@ -5,7 +5,6 @@
 <!-- Basic clickjacking guard: bust out if this page is ever loaded inside someone else's frame/iframe -->
 <script>if (window.top !== window.self) { window.top.location = window.self.location; }</script>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <script id="tols-theme-preload">
     (function(){
       try {
@@ -20,14 +19,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- ===== A. OPTIMIZED TITLE & META TAGS ===== -->
+<!-- MoneyTols 9.4: calculation clarifications, privacy alignment, SEO and navigation improvements -->
 <title>2026 Federal Income Tax Calculator | Free Take-Home Pay Estimator</title>
-<meta content="Free 2026 federal income tax calculator. Instantly estimate take-home pay, FICA, state tax &amp; refunds using official IRS brackets. No signup required." name="description"/>
+<meta content="Free 2026 US tax calculator for estimated federal income tax, FICA and take-home pay, plus hourly, loan, mortgage and savings tools. No signup required." name="description"/>
 <link href="https://moneytols.com/" rel="canonical"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
 <link href="https://cdn.jsdelivr.net" rel="dns-prefetch"/>
 <!-- ===== E. FRESHNESS SIGNALS ===== -->
 <meta content="2025-10-01T00:00:00+00:00" property="article:published_time"/>
-<meta content="2026-10-27T00:00:00+00:00" property="article:modified_time"/>
+<meta content="2026-12-15T00:00:00+00:00" property="article:modified_time"/>
 <meta content="website" property="og:type"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="2026 Federal Income Tax Calculator – Free Take-Home Pay Estimate" property="og:title"/>
@@ -93,7 +94,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Free online calculator that estimates 2026 US federal income tax, FICA, Child Tax Credit, state tax and take-home pay using official IRS brackets and standard deductions.",
+      "description": "Free online calculator that estimates 2026 US federal income tax, FICA, Child Tax Credit, state tax and take-home pay using 2026 IRS brackets and standard deductions, with clearly labeled simplified credit and state-tax estimates.",
       "url": "https://moneytols.com/#calculator",
       "featureList": [
         "2026 IRS tax brackets",
@@ -107,55 +108,8 @@
   ]
 }
   </script>
-<!-- ===== C. ARTICLE SCHEMA (E-E-A-T Boost) ===== -->
+<!-- ===== (Article schema removed: an Article type without a body makes little sense on a single-page tool) ===== -->
 
-<!-- ===== D. HOWTO SCHEMA ===== -->
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "How to Calculate Your 2026 Federal Income Tax and Take-Home Pay",
-    "description": "Step-by-step guide to estimate your 2026 federal income tax, FICA withholding and monthly take-home pay.",
-    "totalTime": "PT2M",
-    "estimatedCost": {
-      "@type": "MonetaryAmount",
-      "currency": "USD",
-      "value": "0"
-    },
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Enter your filing status",
-        "text": "Select Single, Married Filing Jointly, Married Filing Separately, or Head of Household."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Enter your gross annual income",
-        "text": "Type your total wages or salary for the 2026 tax year, or drag the slider."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Add pre-tax deductions",
-        "text": "Enter contributions to a traditional 401(k), HSA, or FSA that reduce taxable income."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 4,
-        "name": "Choose standard or itemized deduction",
-        "text": "Select the standard deduction or enter your itemized total if it's higher."
-      },
-      {
-        "@type": "HowToStep",
-        "position": 5,
-        "name": "Review your results",
-        "text": "See your federal tax, FICA, state tax estimate and take-home pay instantly."
-      }
-    ]
-  }
-  </script>
 <!-- ===== J. ENHANCED WEBPAGE + L. SPEAKABLE SCHEMA ===== -->
 <script type="application/ld+json">
   {
@@ -166,7 +120,7 @@
   "description": "Free 2026 federal income tax calculator. Instantly estimate take-home pay, FICA, state tax and refunds using official IRS brackets.",
   "inLanguage": "en-US",
   "datePublished": "2025-10-01",
-  "dateModified": "2026-10-27",
+  "dateModified": "2026-12-15",
   "isPartOf": {
     "@type": "WebSite",
     "name": "MoneyTols",
@@ -221,9 +175,9 @@
   }
 }
   </script>
-<!-- ===== ENHANCED FAQ SCHEMA (H) ===== -->
+<!-- ===== FAQ SCHEMA (mirrors the visible FAQ) ===== -->
 <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -232,7 +186,7 @@
       "name": "What is the difference between marginal and effective tax rate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your marginal rate is the rate applied to your last dollar of taxable income — useful for deciding whether to contribute more to a 401(k). Your effective federal rate is federal income tax after nonrefundable credits, divided by gross income. It is not a complete measure of total payroll and state taxes, and it may not always be lower than the marginal rate in every simplified scenario."
+        "text": "Your marginal rate is the rate applied to your last dollar of taxable income — useful for deciding whether to contribute more to a 401(k). Your effective federal rate is federal income tax after nonrefundable credits, divided by gross income. It is not a complete measure of total payroll and state taxes. In this simplified model the effective federal rate is always at or below your marginal rate."
       }
     },
     {
@@ -248,7 +202,7 @@
       "name": "Does this include Social Security and Medicare taxes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Social Security is 6.2% of wages up to the 2026 wage base of $184,500. Medicare is 1.45% on all wages, plus an Additional Medicare Tax of 0.9% on wages above $200,000 (single/HOH), $250,000 (joint) or $125,000 (married filing separately)."
+        "text": "Yes. Social Security is 6.2% of wages up to the 2026 wage base of $184,500. Medicare is 1.45% on all wages, plus an Additional Medicare Tax of 0.9% on wages above $200,000 (single/HOH), $250,000 (joint) or $125,000 (married filing separately). Note that pre-tax items differ for FICA purposes: HSA contributions through payroll avoid FICA, while traditional 401(k) contributions do not."
       }
     },
     {
@@ -256,7 +210,7 @@
       "name": "Why is my state tax only an estimate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "States differ enormously: nine have no wage income tax, some are flat-rate, and others have their own brackets, deductions and credits. This tool applies a single representative rate per state to your federal taxable income to give you a ballpark figure, not a filing-ready number."
+        "text": "States differ enormously: nine have no wage income tax, some are flat-rate, and others have their own brackets, deductions and credits. This tool applies one illustrative flat rate per state to approximate adjusted gross income (gross pay less entered pre-tax deductions). It does not reproduce state-specific tax brackets, deductions, credits or local taxes, so it is a rough planning figure, not a filing-ready calculation."
       }
     },
     {
@@ -272,7 +226,7 @@
       "name": "Which tax year does this calculator use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The 2026 tax year, using the inflation-adjusted brackets, standard deductions and credit amounts published by the IRS in Revenue Procedure 2025-32. Some newer deductions, special situations, and eligibility rules are not fully modeled. These are the numbers for income earned during 2026 and reported on the return you file in 2027."
+        "text": "The 2026 tax year, using the inflation-adjusted brackets, standard deductions and Child Tax Credit amounts published by the IRS in Revenue Procedure 2025-32. State rates and some credits or deductions are simplified estimates; special situations and eligibility rules are not fully modeled. These are the numbers for income earned during 2026 and reported on the return you file in 2027."
       }
     },
     {
@@ -280,7 +234,7 @@
       "name": "What is the 2026 standard deduction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the 2026 tax year the standard deduction is $16,100 for single filers and married filing separately, $32,200 for married filing jointly and qualifying surviving spouses, and $24,150 for heads of household. These amounts are adjusted each year for inflation by the IRS."
+        "text": "For the 2026 tax year the standard deduction is $16,100 for single filers and married filing separately, $32,200 for married filing jointly and qualifying surviving spouses, and $24,150 for heads of household. These amounts are adjusted each year for inflation by the IRS. If your itemized deductions exceed these amounts it may be worth itemizing instead."
       }
     },
     {
@@ -288,7 +242,7 @@
       "name": "How much will I get back as a tax refund?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A refund happens when the amount withheld from your paychecks during the year exceeds your actual tax liability. Subtract the federal tax shown in this calculator from the total federal withholding on your W-2 or pay stub. If withholding is higher you will likely get a refund; if it is lower you may owe at filing."
+        "text": "A refund happens when the amount withheld from your paychecks during the year exceeds your actual tax liability. This calculator estimates your total federal tax bill but does not know how much your employer has already withheld. To estimate your refund, subtract the tax shown here from the federal withholding on your most recent pay stub or W-2. If withholding is higher, you will likely get a refund; if it is lower, you may owe at filing."
       }
     },
     {
@@ -304,7 +258,7 @@
       "name": "What is a W-4 and how does it affect my paycheck?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Form W-4 tells your employer how much federal income tax to withhold from each paycheck. If too little is withheld you may owe a penalty at tax time; if too much is withheld you get a larger refund but give the IRS an interest-free loan all year. Use the results from this calculator to check whether your current withholding is on track."
+        "text": "Form W-4 tells your employer how much federal income tax to withhold from each paycheck. It replaced the old allowances system — now you directly enter dollar amounts for deductions, credits and extra withholding. If too little is withheld you may owe a penalty at tax time; if too much is withheld you get a larger refund but give the IRS an interest-free loan all year. Use the results from this calculator to check whether your current withholding is on track and update your W-4 accordingly."
       }
     },
     {
@@ -336,7 +290,7 @@
       "name": "How much tax do I pay on a $50,000 salary?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A single filer earning $50,000 in 2026 with no pre-tax deductions has a taxable income of $33,900 after the $16,100 standard deduction. Federal income tax is about $3,820, plus $3,100 in Social Security and $725 in Medicare, for a total of roughly $7,645 and take-home pay of about $42,355 per year, or $3,530 per month before any state tax."
+        "text": "A single filer earning $50,000 in 2026 with no pre-tax deductions has a taxable income of $33,900 after the $16,100 standard deduction. Federal income tax is about $3,820, plus $3,100 in Social Security and $725 in Medicare, for a total of roughly $7,645 — take-home pay of about $42,355 per year, or $3,530 per month before any state tax."
       }
     },
     {
@@ -344,15 +298,7 @@
       "name": "How much tax do I pay on a $100,000 salary?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A single filer earning $100,000 in 2026 with no pre-tax deductions has a taxable income of $83,900 after the standard deduction. Federal income tax is about $13,170, plus $6,200 in Social Security and $1,450 in Medicare, for a total of roughly $20,820 and take-home pay of about $79,180 per year, or $6,598 per month before any state tax. Contributing to a 401(k) or HSA would lower these figures."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between gross pay and net pay?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Gross pay is your total earnings before any deductions — your salary or hourly rate times hours worked. Net pay (take-home pay) is what actually lands in your bank account after federal income tax, FICA (Social Security and Medicare), state tax, and any benefit or retirement deductions. For example, $60,000 gross might become roughly $50,000 net after taxes."
+        "text": "A single filer earning $100,000 in 2026 with no pre-tax deductions has a taxable income of $83,900 after the standard deduction. Federal income tax is about $13,170, plus $6,200 in Social Security and $1,450 in Medicare, for a total of roughly $20,820 — take-home pay of about $79,180 per year, or $6,598 per month before any state tax. Contributing to a 401(k) or HSA would lower these figures."
       }
     },
     {
@@ -360,7 +306,7 @@
       "name": "How much is 2026 federal income tax on $75,000?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A single filer earning $75,000 in 2026 with no pre-tax deductions has taxable income of $58,900 after the $16,100 standard deduction. Using the 2026 federal brackets, estimated federal income tax is $7,670. Social Security is $4,650 and Medicare is $1,087.50, for estimated federal income tax plus employee FICA of $13,407.50. Estimated take-home pay is $61,592.50 per year, or about $5,132.71 per month before state tax or other deductions. This is a simplified example."
+        "text": "A single filer earning $75,000 in 2026 with no pre-tax deductions has taxable income of $58,900 after the $16,100 standard deduction. Estimated federal income tax is $7,670, plus $4,650 in Social Security and $1,087.50 in Medicare, for total federal tax and FICA of $13,407.50 — estimated take-home pay of $61,592.50 per year, or $5,132.71 per month before state tax."
       }
     },
     {
@@ -385,6 +331,142 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, traditional 401(k) contributions reduce your federal taxable income for 2026. The 2026 employee contribution limit is $24,500. Eligible participants age 50 and older can generally contribute an additional $8,000 (usual combined maximum $32,500); participants ages 60–63 may qualify for a higher $11,250 catch-up limit if their plan allows it. Special rules can apply. However, 401(k) contributions remain subject to Social Security and Medicare (FICA) taxes. This calculator lets you enter your pre-tax 401(k) amount to see the impact."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between gross pay and net pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gross pay is your total earnings before any deductions — your salary or hourly rate times hours worked. Net pay (take-home pay) is what actually lands in your bank account after federal income tax, FICA, state tax, and benefit or retirement deductions. For example, $60,000 gross might become roughly $50,000 net after taxes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "$25 an hour is how much a year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At $25 per hour working a standard full-time schedule of 40 hours per week and 52 weeks per year, your gross annual salary is $52,000. That breaks down to about $4,333 per month, $2,000 per biweekly paycheck, or $1,000 per week before taxes and deductions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between biweekly and semi-monthly pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Biweekly means you get paid every two weeks — 26 paychecks per year. Semi-monthly means twice per month — 24 paychecks per year. Biweekly paychecks are slightly smaller but you get two extra per year. For a $52,000 salary, biweekly pay is $2,000 per check while semi-monthly is about $2,167 per check."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I convert annual salary to hourly rate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide your annual salary by the total hours you work in a year. For a standard full-time schedule, that's 2,080 hours (40 hours × 52 weeks). For example, $60,000 ÷ 2,080 = $28.85 per hour. If you work a different schedule, adjust the hours per week and weeks per year in this calculator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many hours per year is full-time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard US full-time schedule is 40 hours per week × 52 weeks = 2,080 hours per year. Some employers use 50 weeks instead of 52 to account for unpaid time off, which gives 2,000 hours — a common rule of thumb for quick mental math."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is a loan payment calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lenders use the amortization formula: M = P × r × (1+r)^n ÷ ((1+r)^n − 1). P is the loan amount, r is the monthly interest rate (APR divided by 12), and n is the total number of monthly payments. This gives a fixed monthly amount where early payments are mostly interest and later payments are mostly principal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does paying extra reduce the total interest on a loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, significantly. Extra payments go directly toward your principal balance. Since interest is calculated on the remaining balance, a lower balance means less interest charged every month going forward. Use the \"Extra monthly payment\" field in this calculator to see exactly how much interest you could save and how much sooner you'd pay off the loan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good interest rate for a personal loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As of 2026, personal loan rates typically range from about 6% to 36% depending on your credit score, income, and loan term. Borrowers with excellent credit (740+) generally see rates under 12%, while those with fair credit may face rates of 20% or more. Auto loans tend to have lower rates, often 5%–12% for new cars."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I choose a shorter or longer loan term?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A shorter term means higher monthly payments but much less total interest. A longer term lowers your monthly payment but costs more over the life of the loan. For example, a $25,000 loan at 7.5% costs about $5,057 in interest over 5 years but $8,321 over 8 years. Choose the shortest term whose monthly payment fits comfortably in your budget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much house can I afford?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A common guideline is the 28/36 rule: your monthly housing payment (principal, interest, taxes, insurance) should be at most 28% of your gross monthly income, and your total debt payments (including the mortgage, car loans, credit cards) should stay under 36%. For a $100,000 annual income ($8,333/month), that means a maximum housing payment of about $2,333 per month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is PMI and how do I avoid it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PMI (Private Mortgage Insurance) protects the lender if you default on the loan. It's typically required when your down payment is less than 20% of the home price. PMI usually costs 0.3%–1.5% of the loan amount per year — on a $320,000 loan, that's $960–$4,800 annually. To avoid PMI, put down at least 20%. Once you reach 20% equity through payments or appreciation, you can request to have it removed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I choose a 30-year or 15-year mortgage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 15-year mortgage has higher monthly payments but dramatically less total interest, and it typically comes with a lower interest rate than a 30-year loan. A 30-year mortgage offers lower, more manageable payments. Comparing both at the same 6.5% rate on a $320,000 loan isolates the term effect: a 15-year term costs about $2,790/month with $182,000 total interest, while a 30-year term costs about $2,023/month but $408,000 total interest. In practice the 15-year rate is usually lower, which widens the interest gap further. Choose based on your monthly budget and long-term goals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should I put down on a house?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The traditional recommendation is 20% to avoid PMI and get the best rates. However, many lenders offer loans with as little as 3%–5% down. A larger down payment means lower monthly payments, less interest over the life of the loan, and no PMI. A smaller down payment preserves your cash for emergencies, repairs, and other investments. Consider your full financial picture before deciding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is compound interest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compound interest is when you earn interest on both your original deposit and on the interest that has already accumulated. For example, $1,000 at 7% earns $70 in year one. In year two, you earn 7% on $1,070 — $74.90. Over decades, this snowball effect turns small regular contributions into significant wealth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should I save monthly to reach $100,000?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your timeline and expected return. At a 7% annual return: to reach $100,000 in 10 years, you'd need to save about $578/month. In 15 years, about $315/month. In 20 years, about $192/month. The longer your timeline, the less you need to contribute each month because compound interest does more of the heavy lifting. Use this calculator to test different scenarios."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good annual return for savings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on where you put your money. High-yield savings accounts often pay well above standard bank rates, with no risk to your balance, and CDs offer similar or slightly higher rates for locked-in terms. APYs move with the market, so check current rates before committing. The S&P 500 has historically returned about 10% annually on average before inflation (roughly 7% after inflation), but with significant year-to-year volatility. For long-term goals (10+ years), investing typically outperforms savings. For short-term goals, stick with insured savings products."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much of my savings should be in an emergency fund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most financial advisors recommend 3–6 months of essential expenses in an easily accessible emergency fund. If your essential monthly costs (rent, food, utilities, transportation, insurance) total $3,000, aim for $9,000–$18,000. Keep this in a high-yield savings account where it's safe, liquid, and earning some interest. Once your emergency fund is fully stocked, redirect monthly contributions toward investing for long-term goals."
       }
     }
   ]
@@ -1445,16 +1527,10 @@
     /* ---------- RESPONSIVE ---------- */
     @media (max-width: 1100px) {
       .ftc-calculator-layout { grid-template-columns: 1fr; }
-      --sidebar { display: none !important; }
     }
 
     @media (max-width: 860px) {
       .ftc-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 767px) {
-      --desktop-only { display: none; }
-      --mobile { display: flex; }
     }
 
     @media (max-width: 640px) {
@@ -1790,7 +1866,6 @@
     .ftc-calc-tile { background:var(--glass-bg-subtle); border-color:var(--glass-border); border-radius:12px; }
     .ftc-calc-tile:hover,.ftc-calc-tile:focus-visible { transform:translateY(-2px); background:var(--glass-bg); }
     .ftc-disclaimer { background:var(--glass-bg-subtle); box-shadow:none; }
-    { background:transparent; border-color:var(--glass-border); border-style:dashed; box-shadow:none; }
     .ftc-sponsored-bar { border-color:var(--glass-border); background:var(--glass-bg); box-shadow:none; }
     .ftc-sponsored-copy strong { color:var(--text-primary); }
     .ftc-sponsored-btn-primary { background:#4f46e5; color:#fff; }
@@ -2046,8 +2121,6 @@
     .ftc-wrap input[type="number"], .ftc-wrap select { background-color:var(--glass-bg-subtle); box-shadow:inset 0 1px 2px rgba(31,38,135,.06); }
     .ftc-seg button[aria-pressed="true"] { box-shadow:0 3px 10px rgba(31,38,135,.14), var(--glass-edge); }
     .ftc-scroll { box-shadow:var(--glass-edge); }
-    { background:rgba(255,255,255,.18); }
-    html[data-theme="dark"] { background:rgba(255,255,255,.03); }
 
     @media (max-width:640px) {
       :root { --glass-blur:10px; }
@@ -2119,7 +2192,7 @@
     /* Ad rail needs room: hide it when the sidebar leaves too little width */
     @media (max-width: 1280px) {
       .ftc-calculator-layout { grid-template-columns: minmax(0, 1fr); }
-      .tols-ad-sidebar-col, --sidebar, --sidebar-sm { display: none !important; }
+      .tols-ad-sidebar-col { display: none !important; }
     }
 
     /* Tablet / mobile: sidebar becomes a top bar */
@@ -2131,6 +2204,7 @@
         padding: 8px 10px; border-radius: 16px; overflow-x: auto; overflow-y: hidden;
         -webkit-overflow-scrolling: touch; scrollbar-width: none;
       }
+      .ftc-topnav a { min-height: 44px; }
       .ftc-topnav::-webkit-scrollbar { display: none; }
       .ftc-nav-label { display: none; }
       .ftc-topnav-brand { width: auto; margin: 0 6px 0 0; padding: 0 6px 0 0; flex: 0 0 auto; }
@@ -2628,16 +2702,6 @@
       text-decoration-color: var(--brand-light);
     }
 
-    /* ---------- ad slots read as intentional placeholders ---------- */
-    {
-      border-color: var(--tols-line);
-      border-style: dashed;
-      background: color-mix(in srgb, var(--text-tertiary) 5%, transparent);
-    }
-    html[data-theme="dark"] {
-      background: color-mix(in srgb, #a9bcd8 4%, transparent);
-    }
-
     /* ---------- footer ---------- */
     .ftc-footer {
       display: block;
@@ -2672,7 +2736,7 @@
       font-size: .73rem;
       color: var(--tols-ink-3);
     }
-    .ftc-footer-col h2 {
+    .ftc-footer-col .ftc-footer-heading {
       font: 800 .68rem/1.3 var(--heading-font);
       letter-spacing: .12em;
       text-transform: uppercase;
@@ -3022,16 +3086,128 @@
   .ftc-sponsored-btn, .ftc-sponsored-btn span { transition: none !important; }
   .ftc-sponsored-btn:hover { transform: none; }
 }
+    /* ---------- cookie consent ---------- */
+    .tols-consent {
+      position: fixed;
+      left: 16px; right: 16px; bottom: 16px;
+      z-index: 9999;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 18px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--glass-bg-strong, #fff);
+      border: 1px solid var(--glass-border, #e2e5ee);
+      box-shadow: 0 18px 44px rgba(31, 38, 135, .22);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      color: var(--text-primary, #0a1628);
+      font-size: .84rem;
+      line-height: 1.55;
+    }
+    .tols-consent[hidden] { display: none !important; }
+    .tols-consent p { margin: 0; flex: 1 1 340px; min-width: 0; }
+    .tols-consent a { color: var(--brand, #4f46e5); font-weight: 600; }
+    .tols-consent-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tols-consent button {
+      font: inherit;
+      font-weight: 700;
+      font-size: .8rem;
+      padding: 9px 16px;
+      border-radius: 9px;
+      cursor: pointer;
+      border: 1px solid var(--glass-border-strong, #cfd6e4);
+      background: var(--glass-bg-subtle, transparent);
+      color: var(--text-primary, #0a1628);
+    }
+    .tols-consent button.tols-consent-accept {
+      background: #0f766e;
+      border-color: #0f766e;
+      color: #fff;
+    }
+    .tols-consent button:focus-visible { outline: 3px solid var(--brand-light, #818cf8); outline-offset: 2px; }
+    @media (max-width: 560px) {
+      .tols-consent { left: 10px; right: 10px; bottom: 10px; padding: 14px; }
+      .tols-consent-actions { width: 100%; }
+      .tols-consent-actions button { flex: 1 1 auto; }
+    }
+
+/* ===================== COLOUR SCHEME: FINANCE TEAL ===================== */
+:root {
+  --brand: #0f766e;
+  --brand-light: #2dd4bf;
+  --brand-soft: rgba(15, 118, 110, 0.12);
+  --accent: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+  --bg-gradient: linear-gradient(135deg, #e6f4f1 0%, #eef7f2 30%, #e3f1f4 60%, #f0f7ee 100%);
+  --lg-orb-a: rgba(13, 148, 136, .45); --lg-orb-b: rgba(16, 185, 129, .38);
+  --lg-orb-c: rgba(34, 211, 238, .34); --lg-orb-d: rgba(20, 184, 166, .40);
+}
+html[data-theme="dark"] {
+  --brand: #2dd4bf;
+  --brand-light: #5eead4;
+  --brand-soft: rgba(45, 212, 191, 0.15);
+  --accent: #34d399;
+  --accent-soft: rgba(52, 211, 153, 0.12);
+  --bg-gradient: linear-gradient(135deg, #042f2e 0%, #062e2b 30%, #052a33 60%, #0b2e26 100%);
+  --lg-orb-a: rgba(13, 148, 136, .45); --lg-orb-b: rgba(16, 185, 129, .30);
+  --lg-orb-c: rgba(34, 211, 238, .26); --lg-orb-d: rgba(20, 184, 166, .40);
+}
+.ftc-hero {
+  background:
+    radial-gradient(90% 120% at 100% -20%, rgba(255,255,255,.24), transparent 55%),
+    radial-gradient(70% 90% at 0% 120%, rgba(16,185,129,.34), transparent 60%),
+    linear-gradient(135deg, rgba(15,118,110,.86), rgba(13,148,136,.74)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.28), inset 1.5px 1.5px 0 rgba(255,255,255,.55), inset -1px -1px 0 rgba(255,255,255,.12), inset 0 0 40px rgba(255,255,255,.08), 0 30px 70px -26px rgba(4,47,46,.55) !important;
+}
+.ftc-hero h1, .ftc-hero h2 { color: #ffffff; }
+.ftc-hero p { color: #d5f2ed; }
+.ftc-hero .ftc-badge { color: #b9f5ec; }
+.ftc-hero .ftc-breadcrumb a, .ftc-hero .ftc-breadcrumb li[aria-hidden="true"], .ftc-hero .ftc-updated { color: #a7f3e6; }
+.ftc-hero .ftc-updated::before { background: #6ee7b7; box-shadow: 0 0 0 3px rgba(110, 231, 183, .22); }
+.ftc-kpi:first-child {
+  background: linear-gradient(135deg, rgba(15,118,110,.95), rgba(13,148,136,.88)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.32), inset 1.5px 1.5px 0 rgba(255,255,255,.66), inset -1px -1px 0 rgba(255,255,255,.16), 0 18px 40px -12px rgba(15,118,110,.58) !important;
+}
+.ftc-kpi:first-child span, .ftc-kpi:first-child .ftc-kpi-sub { color: #ccfbf1; }
+.ftc-btn:not(.ftc-btn-secondary), .ftc-sponsored-btn-primary {
+  background: linear-gradient(180deg, rgba(45,212,191,.96), rgba(15,118,110,.98)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.35), inset 0 1.5px 0 rgba(255,255,255,.60), 0 12px 26px -8px rgba(15,118,110,.60) !important;
+}
+.ftc-btn:not(.ftc-btn-secondary):hover { box-shadow: 0 12px 26px rgba(15,118,110,.34), inset 0 1px 0 rgba(255,255,255,.45) !important; }
+.ftc-topnav a[aria-current="page"], .ftc-topnav a[aria-current="page"]:hover {
+  background: linear-gradient(135deg, rgba(15,118,110,.94), rgba(13,148,136,.88)) !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.30), inset 1px 1.5px 0 rgba(255,255,255,.60), 0 10px 26px -6px rgba(15,118,110,.55) !important;
+}
+.ftc-topnav a[aria-current="page"] .ico { background: rgba(255,255,255,.18); color: #fff; }
+.ftc-kpi.ftc-k1 { border-top-color: #0d9488; }
+.ftc-kpi.ftc-k2 { border-top-color: #10b981; }
+.ftc-kpi.ftc-k3 { border-top-color: #f59e0b; }
+.ftc-kpi.ftc-k4 { border-top-color: #64748b; }
+.ftc-kpi:first-child.ftc-k1 { border-top-color: transparent; }
+.ftc-wrap input[type="range"] { accent-color: #0f766e; }
+.ftc-wrap input[type="range"]::-webkit-slider-thumb { background: #0f766e; border: 3px solid #fff; }
+.ftc-wrap input[type="range"]::-moz-range-thumb { background: #0f766e; border: 3px solid #fff; }
 </style>
 <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
-<meta content="#4f46e5" media="(prefers-color-scheme: light)" name="theme-color"/>
-<meta content="#0f172a" media="(prefers-color-scheme: dark)" name="theme-color"/>
+<meta content="#0f766e" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#042f2e" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
 <meta content="MoneyTols" name="author"/>
 <meta content="US" name="geo.region"/>
 </head>
 <body>
 <a href="#main" id="tols-skip-link">Skip to main content</a>
+<div class="tols-consent" hidden="" id="tols-consent" role="dialog" aria-label="Cookie consent" aria-live="polite">
+<p>We use cookies for advertising on this site. With your consent, our ad partner may set cookies to measure ads and prevent fraud. The calculators work either way. See our <a data-page="privacy" href="#privacy">Privacy Policy</a>.</p>
+<div class="tols-consent-actions">
+<button class="tols-consent-accept" id="tols-consent-accept" type="button">Accept</button>
+<button id="tols-consent-decline" type="button">Decline</button>
+</div>
+</div>
 <div class="ftc-wrap" id="ftc">
 <nav aria-label="Main navigation" class="ftc-topnav">
 <span class="ftc-topnav-brand">MoneyTols</span>
@@ -3047,7 +3223,7 @@
 <a data-page="privacy" href="#privacy"><span class="ico" aria-hidden="true"><svg class="tols-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7.2a4 4 0 0 1 8 0V10"/></svg></span><span>Privacy</span></a>
 <a data-page="terms" href="#terms"><span class="ico" aria-hidden="true"><svg class="tols-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2.6H7.2A2.6 2.6 0 0 0 4.6 5.2v13.6a2.6 2.6 0 0 0 2.6 2.6h9.6a2.6 2.6 0 0 0 2.6-2.6V8z"/><path d="M14 2.6V8h5.4"/><path d="M8.6 13h6.8M8.6 17h4.8"/></svg></span><span>Terms</span></a>
 <div class="ftc-side-card">
-<h2 class="ftc-side-card-title">2026 at a glance</h2>
+<p class="ftc-side-card-title">2026 at a glance</p>
 <dl class="ftc-side-list">
 <div><dt>Standard deduction</dt><dd>$16,100</dd></div>
 <div><dt>SS wage base</dt><dd>$184,500</dd></div>
@@ -3076,7 +3252,7 @@
 <li aria-current="page">Federal Income Tax Calculator</li>
 </ol>
 </nav>
-<p class="ftc-updated">Last updated: October 2026 · Reviewed by the MoneyTols team</p>
+<p class="ftc-updated">Last updated: December 2026 · Reviewed by the MoneyTols team</p>
 
 <div class="ftc-badge">Tax year 2026 · IRS Rev. Proc. 2025-32</div>
 <h1>Free 2026 Federal Income Tax Calculator</h1>
@@ -3124,6 +3300,10 @@
 <div class="ftc-input-affix ftc-input-affix--pre"><span class="ftc-affix ftc-affix--pre">$</span><input id="ftc-ficaexempt" min="0" step="100" type="number" value="0"/></div>
 </div>
 <div class="ftc-field">
+<label for="ftc-newded">Additional eligible deductions <span class="ftc-hint">(optional: enter an amount you have independently determined is eligible; limits and phaseouts are not verified)</span></label>
+<div class="ftc-input-affix ftc-input-affix--pre"><span class="ftc-affix ftc-affix--pre">$</span><input id="ftc-newded" min="0" step="100" type="number" value="0"/></div>
+</div>
+<div class="ftc-field">
 <label>Deduction type</label>
 <div aria-label="Deduction type" class="ftc-seg" role="group">
 <button aria-pressed="true" id="ftc-std" type="button">Standard</button>
@@ -3133,9 +3313,10 @@
 <div class="ftc-field" hidden="" id="ftc-itemwrap">
 <label for="ftc-itemized">Total itemized deductions</label>
 <div class="ftc-input-affix ftc-input-affix--pre"><span class="ftc-affix ftc-affix--pre">$</span><input id="ftc-itemized" min="0" step="500" type="number" value="20000"/></div>
+<p class="ftc-note" id="ftc-item-note" role="status" style="display:none;margin-top:8px"></p>
 </div>
 <div class="ftc-field">
-<label for="ftc-state">State <span class="ftc-hint">(optional, simplified flat-rate estimate)</span></label>
+<label for="ftc-state">State <span class="ftc-hint">(optional, simplified estimate: one flat rate per state on federal AGI)</span></label>
 <select id="ftc-state"></select>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
@@ -3147,20 +3328,20 @@
 <summary><span class="ftc-disclosure-ico" aria-hidden="true">
 <svg class="tols-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.4"/><path d="M12 11v5.4M12 7.8h.01"/></svg></span>Notes, assumptions &amp; what this estimate excludes</summary>
 <div class="ftc-disclosure-body">
-<p class="ftc-note">Federal estimate only. This is a planning estimate, not tax advice or a filing-ready calculation. The state figure is a simplified representative-rate estimate, and the federal effective rate excludes FICA and state tax. Standard deduction 2026: Single $16,100 · MFJ $32,200 · MFS $16,100 · HOH $24,150. Child Tax Credit estimate: up to $2,200 per child entered, each assumed to be a qualifying child, with an approximate $50-per-$1,000 phaseout above $200,000 ($400,000 MFJ); a simplified refundable ACTC estimate is modeled using the earned-income formula, but age, relationship, residency, SSN, filing-specific rules, and other eligibility requirements are not fully modeled. State tax uses a simplified representative rate and is not a filing calculation. Pre-tax deductions reduce federal taxable income and take-home pay. FICA is calculated on gross wages unless you enter a FICA-exempt amount above, because traditional 401(k)/403(b) contributions generally remain subject to Social Security and Medicare taxes; payroll HSA/FSA and some benefit deductions may be FICA-exempt, so your actual FICA and take-home pay may differ.</p>
-<p class="ftc-note">Some 2026 provisions—such as qualified overtime/tips deductions, senior deductions, special credits, and detailed state rules—may require additional information and are not fully modeled here.</p>
+<p class="ftc-note">Federal estimate only. This is a planning estimate, not tax advice or a filing-ready calculation. The state figure is a simplified representative-rate estimate, and the federal effective rate excludes FICA and state tax. Standard deduction 2026: Single $16,100 · MFJ $32,200 · MFS $16,100 · HOH $24,150. Child Tax Credit estimate: up to $2,200 per child entered, each assumed to be a qualifying child, with an approximate $50-per-$1,000 phaseout above $200,000 ($400,000 MFJ); a simplified refundable ACTC estimate is modeled using the earned-income formula, but age, relationship, residency, SSN, filing-specific rules, and other eligibility requirements are not fully modeled. State tax uses a simplified representative flat rate applied to approximate AGI (gross income less entered pre-tax deductions); it is not a state return calculation. Pre-tax deductions reduce federal taxable income and take-home pay. FICA is calculated on gross wages unless you enter a FICA-exempt amount above, because traditional 401(k)/403(b) contributions generally remain subject to Social Security and Medicare taxes; payroll HSA/FSA and some benefit deductions may be FICA-exempt, so your actual FICA and take-home pay may differ.</p>
+<p class="ftc-note">The 2026 deductions for qualified tips, overtime, car-loan interest and the senior deduction can be entered in the "Other 2026 deductions" field, but each has its own eligibility rules, caps and income phase-outs that this tool does not verify. Special credits and detailed state rules are not fully modeled.</p>
 </div>
 </details>
 </section>
 <section class="ftc-card">
 <h2>Your estimate</h2>
-<div class="ftc-kpis">
+<div class="ftc-kpis" aria-live="polite">
 <div class="ftc-kpi ftc-k1"><span>Take-home / year</span><strong id="ftc-net">—</strong><small class="ftc-kpi-sub">After federal tax, FICA and state tax</small></div>
 <div class="ftc-kpi ftc-k2"><span>Take-home / month</span><strong id="ftc-netm">—</strong><small class="ftc-kpi-sub">Average per pay period</small></div>
 <div class="ftc-kpi ftc-k3"><span>Federal effective rate</span><strong id="ftc-eff">—</strong><small class="ftc-kpi-sub">Federal tax ÷ gross income</small></div>
 <div class="ftc-kpi ftc-k4"><span>Marginal rate</span><strong id="ftc-marg">—</strong><small class="ftc-kpi-sub">Rate on your last dollar</small></div>
 </div>
-<ul class="ftc-lines">
+<ul class="ftc-lines" aria-live="polite">
 <li><span>Gross income</span><span id="ftc-gross">—</span></li>
 <li><span>Pre-tax deductions</span><span id="ftc-l-pretax">—</span></li>
 <li><span id="ftc-dedlabel">Standard deduction</span><span id="ftc-l-ded">—</span></li>
@@ -3173,7 +3354,7 @@
 </ul>
 <p class="ftc-note" id="ftc-refund-note" style="margin-top:12px;display:none"></p>
 <p class="ftc-callout"><span class="ftc-callout-ico" aria-hidden="true"><svg class="tols-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.4"/><path d="M12 11v5.4M12 7.8h.01"/></svg></span><span>Take-home pay is an annual estimate before any refund. Federal tax is shown after the nonrefundable Child Tax Credit only. Any refundable Additional Child Tax Credit is received as a refund when you file, so it is not part of take-home pay or total tax. State tax is a rough flat-rate estimate and excludes local taxes and state payroll programs.</span></p>
-<div class="ftc-chartbox"><canvas id="ftc-chart"></canvas></div>
+<div class="ftc-chartbox" role="img" aria-label="Doughnut chart splitting your pay into take-home pay, federal tax, FICA and state tax"><canvas id="ftc-chart" aria-hidden="true"></canvas></div>
 </section>
 </div>
 </div>
@@ -3295,17 +3476,17 @@
 <section class="ftc-card ftc-faq" id="ftc-faq-section">
 <h2>Frequently asked questions</h2>
 <details open=""><summary>What is the difference between marginal and effective tax rate?</summary>
-<p>Your marginal rate is the rate applied to your last dollar of taxable income — useful for deciding whether to contribute more to a 401(k). Your effective federal rate is federal income tax after nonrefundable credits, divided by gross income. It is not a complete measure of total payroll and state taxes, and it may not always be lower than the marginal rate in every simplified scenario.</p></details>
+<p>Your marginal rate is the rate applied to your last dollar of taxable income — useful for deciding whether to contribute more to a 401(k). Your effective federal rate is federal income tax after nonrefundable credits, divided by gross income. It is not a complete measure of total payroll and state taxes. In this simplified model the effective federal rate is always at or below your marginal rate.</p></details>
 <details><summary>Should I take the standard deduction or itemize?</summary>
 <p>In general, compare your eligible itemized deductions with the standard deduction and use the applicable rules for your filing situation. This simplified tool lets you enter either a standard or itemized amount but does not determine full itemization eligibility. Itemizing usually only wins if you have a large mortgage interest, state and local tax, medical or charitable total.</p></details>
 <details><summary>Does this include Social Security and Medicare taxes?</summary>
 <p>Yes. Social Security is 6.2% of wages up to the 2026 wage base of $184,500. Medicare is 1.45% on all wages, plus an Additional Medicare Tax of 0.9% on wages above $200,000 (single/HOH), $250,000 (joint) or $125,000 (married filing separately). Note that pre-tax items differ for FICA purposes: HSA contributions through payroll avoid FICA, while traditional 401(k) contributions do not.</p></details>
 <details><summary>Why is my state tax only an estimate?</summary>
-<p>States differ enormously: nine have no wage income tax, some are flat-rate, and others have their own brackets, deductions and credits. This tool applies a single representative rate per state to your federal taxable income to give you a ballpark figure, not a filing-ready number.</p></details>
+<p>States differ enormously: nine have no wage income tax, some are flat-rate, and others have their own brackets, deductions and credits. This tool applies one illustrative flat rate per state to approximate adjusted gross income (gross pay less entered pre-tax deductions). It does not reproduce state-specific tax brackets, deductions, credits or local taxes, so it is a rough planning figure, not a filing-ready calculation.</p></details>
 <details><summary>How do pre-tax deductions reduce my tax bill?</summary>
 <p>Traditional 401(k), 403(b), HSA and FSA contributions can reduce federal taxable income when eligible. Traditional 401(k) and 403(b) contributions generally remain subject to FICA, while eligible payroll HSA/FSA contributions may also avoid FICA. A $6,000 contribution for someone in the 22% bracket could reduce federal income tax by about $1,320, depending on eligibility and other details.</p></details>
 <details><summary>Which tax year does this calculator use?</summary>
-<p>The 2026 tax year, using the inflation-adjusted brackets, standard deductions and credit amounts published by the IRS in Revenue Procedure 2025-32. Some newer deductions, special situations, and eligibility rules are not fully modeled. These are the numbers for income earned during 2026 and reported on the return you file in 2027.</p></details>
+<p>The 2026 tax year, using the inflation-adjusted brackets, standard deductions and Child Tax Credit amounts published by the IRS in Revenue Procedure 2025-32. State rates and some credits or deductions are simplified estimates; special situations and eligibility rules are not fully modeled. These are the numbers for income earned during 2026 and reported on the return you file in 2027.</p></details>
 <details><summary>What is the 2026 standard deduction?</summary>
 <p>For the 2026 tax year the standard deduction is <strong>$16,100</strong> for single filers and married filing separately, <strong>$32,200</strong> for married filing jointly and qualifying surviving spouses, and <strong>$24,150</strong> for heads of household. These amounts are adjusted each year for inflation by the IRS. If your itemized deductions exceed these amounts it may be worth itemizing instead.</p></details>
 <details><summary>How much will I get back as a tax refund?</summary>
@@ -3325,7 +3506,7 @@
 <details><summary>How much tax do I pay on a $100,000 salary?</summary>
 <p>A single filer earning $100,000 in 2026 with no pre-tax deductions has a taxable income of $83,900 after the standard deduction. Federal income tax is about <strong>$13,170</strong>, plus $6,200 in Social Security and $1,450 in Medicare, for a total of roughly $20,820 — take-home pay of about $79,180 per year, or $6,598 per month before any state tax. Contributing to a 401(k) or HSA would lower these figures.</p></details>
 <details><summary>How much is 2026 federal income tax on $75,000?</summary>
-<p>A single filer earning $75,000 in 2026 with no pre-tax deductions has taxable income of $58,900 after the $16,100 standard deduction. Federal income tax is approximately <strong>$8,398</strong>, plus $4,650 in Social Security and $1,088 in Medicare, for a total of roughly $14,136 — take-home pay of about $60,864 per year, or $5,072 per month before state tax.</p></details>
+<p>A single filer earning $75,000 in 2026 with no pre-tax deductions has taxable income of $58,900 after the $16,100 standard deduction. Estimated federal income tax is <strong>$7,670</strong>, plus $4,650 in Social Security and $1,087.50 in Medicare, for total federal tax and FICA of $13,407.50 — estimated take-home pay of $61,592.50 per year, or $5,132.71 per month before state tax.</p></details>
 <details><summary>What is the 2026 tax bracket for married filing jointly?</summary>
 <p>For 2026, married filing jointly brackets are: <strong>10%</strong> up to $24,800; <strong>12%</strong> from $24,800 to $100,800; <strong>22%</strong> from $100,800 to $211,400; <strong>24%</strong> from $211,400 to $403,550; <strong>32%</strong> from $403,550 to $512,450; <strong>35%</strong> from $512,450 to $768,700; and <strong>37%</strong> above $768,700.</p></details>
 <details><summary>How do I calculate my 2026 tax refund?</summary>
@@ -3379,27 +3560,6 @@
 </div>
 </section>
 
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
 </div>
 <!-- ===== HOURLY PAGE ===== -->
 <div class="ftc-page" id="page-hourly">
@@ -3525,27 +3685,6 @@
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
 </div>
 </section>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
 </div>
 <!-- ===== LOAN PAGE ===== -->
 <div class="ftc-page" id="page-loan">
@@ -3614,6 +3753,7 @@
 <h2>Year-by-year schedule</h2>
 <div class="ftc-scroll">
 <table>
+<caption class="ftc-note" style="caption-side:top;text-align:left;padding:8px 2px">Loan amortization by year: principal and interest paid, and the remaining balance.</caption>
 <thead><tr><th>Year</th><th>Principal paid</th><th>Interest paid</th><th>Ending balance</th></tr></thead>
 <tbody id="ln-table"></tbody>
 </table>
@@ -3636,7 +3776,7 @@
 <li><span>Total interest</span><span>$5,057</span></li>
 <li><span>Total repaid</span><span>$30,057</span></li>
 </ul>
-<p class="ftc-note" style="margin-top:12px">Stretching the same loan to 8 years would drop the payment but raise total interest to over $10,000 — try it with the term field above, or add an extra monthly payment to see how much interest you'd save.</p>
+<p class="ftc-note" style="margin-top:12px">Stretching the same loan to 8 years would drop the payment to about $347 but raise total interest to about $8,321 — try it with the term field above, or add an extra monthly payment to see how much interest you'd save.</p>
 </section>
 <section class="ftc-card ftc-faq" style="margin-top:20px">
 <h2>Frequently asked questions</h2>
@@ -3672,27 +3812,6 @@
 <a class="ftc-calc-tile" data-page="hourly" href="#hourly"><strong>Hourly to salary calculator</strong><span>Convert hourly pay to annual, monthly and weekly income, or the reverse.</span></a>
 <a class="ftc-calc-tile" data-page="mortgage" href="#mortgage"><strong>Mortgage payment calculator</strong><span>Estimate a full monthly payment with taxes, insurance and PMI.</span></a>
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
-</div>
-</section>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
 </div>
 </section>
 </div>
@@ -3758,6 +3877,10 @@
 <label for="mg-hoa">HOA dues per month</label>
 <input id="mg-hoa" min="0" step="10" type="number" value="0"/>
 </div>
+<div class="ftc-field">
+<label for="mg-pmi">PMI rate per year <span class="ftc-hint">(%, applies only when down payment is under 20%)</span></label>
+<div class="ftc-input-affix ftc-input-affix--post"><span class="ftc-affix ftc-affix--post">%</span><input id="mg-pmi" max="3" min="0" step="0.05" type="number" value="0.6"/></div>
+</div>
 <p aria-live="polite" class="ftc-note" id="mg-error" role="alert" style="display:none;color:var(--error-color)"></p>
 </section>
 <section class="ftc-card">
@@ -3807,7 +3930,7 @@
 <details><summary>What is PMI and how do I avoid it?</summary>
 <p><strong>PMI (Private Mortgage Insurance)</strong> protects the lender if you default on the loan. It's typically required when your down payment is less than 20% of the home price. PMI usually costs 0.3%–1.5% of the loan amount per year — on a $320,000 loan, that's $960–$4,800 annually. To avoid PMI, put down at least 20%. Once you reach 20% equity through payments or appreciation, you can request to have it removed.</p></details>
 <details><summary>Should I choose a 30-year or 15-year mortgage?</summary>
-<p>A <strong>15-year mortgage</strong> has higher monthly payments but a lower interest rate and dramatically less total interest. A <strong>30-year mortgage</strong> offers lower, more manageable payments at a slightly higher rate. For a $320,000 loan at 6.5%, a 15-year term costs about $2,790/month with $182,000 total interest, while a 30-year term costs about $2,023/month but $408,000 total interest. Choose based on your monthly budget and long-term goals.</p></details>
+<p>A <strong>15-year mortgage</strong> has higher monthly payments but dramatically less total interest, and it typically comes with a lower interest rate than a 30-year loan. A <strong>30-year mortgage</strong> offers lower, more manageable payments. Comparing both at the same 6.5% rate on a $320,000 loan isolates the term effect: a 15-year term costs about $2,790/month with $182,000 total interest, while a 30-year term costs about $2,023/month but $408,000 total interest. In practice the 15-year rate is usually lower, which widens the interest gap further. Choose based on your monthly budget and long-term goals.</p></details>
 <details><summary>How much should I put down on a house?</summary>
 <p>The traditional recommendation is <strong>20%</strong> to avoid PMI and get the best rates. However, many lenders offer loans with as little as 3%–5% down. A larger down payment means lower monthly payments, less interest over the life of the loan, and no PMI. A smaller down payment preserves your cash for emergencies, repairs, and other investments. Consider your full financial picture before deciding.</p></details>
 </section>
@@ -3834,27 +3957,6 @@
 <a class="ftc-calc-tile" data-page="hourly" href="#hourly"><strong>Hourly to salary calculator</strong><span>Convert hourly pay to annual, monthly and weekly income, or the reverse.</span></a>
 <a class="ftc-calc-tile" data-page="loan" href="#loan"><strong>Loan payment calculator</strong><span>Monthly payment, total interest and a year-by-year payoff schedule.</span></a>
 <a class="ftc-calc-tile" data-page="savings" href="#savings"><strong>Savings growth calculator</strong><span>See how deposits and compound interest grow over time.</span></a>
-</div>
-</section>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
 </div>
 </section>
 </div>
@@ -3920,6 +4022,7 @@
 <h2>Year-by-year growth</h2>
 <div class="ftc-scroll">
 <table>
+<caption class="ftc-note" style="caption-side:top;text-align:left;padding:8px 2px">Savings growth by year: total contributed, total interest, and the running balance.</caption>
 <thead><tr><th>Year</th><th>Total contributed</th><th>Total interest</th><th>Balance</th></tr></thead>
 <tbody id="sv-table"></tbody>
 </table>
@@ -3928,7 +4031,7 @@
 <section class="ftc-card" style="margin-top:20px">
 <h2>How compound interest grows your savings</h2>
 <p style="color:var(--text-secondary)"><strong>Compound interest</strong> means you earn interest not just on your original deposit, but also on the interest you've already earned. Over time, this creates a snowball effect where your money grows faster and faster. The two key factors are the <strong>interest rate</strong> and the <strong>compounding frequency</strong> — the more often interest is calculated and added, the faster your balance grows.</p>
-<p style="color:var(--text-secondary)">For example, $5,000 invested at 7% annual return grows to about <strong>$9,836 in 10 years</strong> with no additional contributions. But if you add just $300 per month, that same account reaches roughly <strong>$66,000 in 10 years</strong> — about $41,000 of which is pure growth. Time is your most powerful tool: the earlier you start saving, the more compounding works in your favor.</p>
+<p style="color:var(--text-secondary)">For example, $5,000 invested at a 7% annual return grows to about <strong>$10,048 in 10 years</strong> with no additional contributions (monthly compounding). But if you add just $300 per month, that same account reaches roughly <strong>$61,974 in 10 years</strong> — you would have contributed $41,000, so about $20,974 of the total is pure growth. Time is your most powerful tool: the earlier you start saving, the more compounding works in your favor.</p>
 <p style="color:var(--text-secondary)">This projection assumes a constant annual return with monthly compounding and end-of-month contributions. Actual savings and investment returns vary by account, fees, taxes, and market conditions.</p>
 </section>
 <section class="ftc-card" style="margin-top:20px">
@@ -3936,20 +4039,20 @@
 <p style="color:var(--text-secondary)">Starting with $5,000 and adding $300 per month, compounded monthly at a 7% annual return:</p>
 <ul class="ftc-lines">
 <li><span>Total you contributed</span><span>$77,000</span></li>
-<li><span>Interest earned</span><span>$160,835</span></li>
-<li><span>Final balance</span><span>$237,835</span></li>
-<li><span>Share from growth</span><span>68%</span></li>
+<li><span>Interest earned</span><span>$99,472</span></li>
+<li><span>Final balance</span><span>$176,472</span></li>
+<li><span>Share from growth</span><span>56%</span></li>
 </ul>
-<p class="ftc-note" style="margin-top:12px">More than two-thirds of the final balance comes from compound growth, not your own deposits. Starting 10 years earlier would roughly double the result — adjust the years field above to see the effect of time.</p>
+<p class="ftc-note" style="margin-top:12px">About 56% of the final balance comes from compound growth, not your own deposits. Starting 10 years earlier would more than double the result: 30 years at the same rate grows to about $406,574 (2.3×) — adjust the years field above to see the effect of time.</p>
 </section>
 <section class="ftc-card ftc-faq" style="margin-top:20px">
 <h2>Frequently asked questions</h2>
 <details><summary>What is compound interest?</summary>
-<p>Compound interest is when you earn interest on both your original deposit <em>and</em> on the interest that has already accumulated. For example, $1,000 at 7% earns $70 in year one. In year two, you earn 7% on $1,070 — $74.90. Over decades, this snowball effect turns small regular contributions into significant wealth. Albert Einstein reportedly called it "the eighth wonder of the world".</p></details>
+<p>Compound interest is when you earn interest on both your original deposit <em>and</em> on the interest that has already accumulated. For example, $1,000 at 7% earns $70 in year one. In year two, you earn 7% on $1,070 — $74.90. Over decades, this snowball effect turns small regular contributions into significant wealth.</p></details>
 <details><summary>How much should I save monthly to reach $100,000?</summary>
-<p>It depends on your timeline and expected return. At a 7% annual return: to reach $100,000 in <strong>10 years</strong>, you'd need to save about $580/month. In <strong>15 years</strong>, about $320/month. In <strong>20 years</strong>, about $195/month. The longer your timeline, the less you need to contribute each month because compound interest does more of the heavy lifting. Use this calculator to test different scenarios.</p></details>
+<p>It depends on your timeline and expected return. At a 7% annual return: to reach $100,000 in <strong>10 years</strong>, you'd need to save about $578/month. In <strong>15 years</strong>, about $315/month. In <strong>20 years</strong>, about $192/month. The longer your timeline, the less you need to contribute each month because compound interest does more of the heavy lifting. Use this calculator to test different scenarios.</p></details>
 <details><summary>What is a good annual return for savings?</summary>
-<p>It depends on where you put your money. High-yield savings accounts currently offer <strong>4%–5% APY</strong> with no risk. CDs offer similar rates for locked-in terms. The S&amp;P 500 has historically returned about <strong>10% annually</strong> on average before inflation (roughly 7% after inflation), but with significant year-to-year volatility. For long-term goals (10+ years), investing typically outperforms savings. For short-term goals, stick with insured savings products.</p></details>
+<p>It depends on where you put your money. High-yield savings accounts often pay well above standard bank rates, with no risk to your balance, and CDs offer similar or slightly higher rates for locked-in terms. APYs move with the market, so check current rates before committing. The S&amp;P 500 has historically returned about <strong>10% annually</strong> on average before inflation (roughly 7% after inflation), but with significant year-to-year volatility. For long-term goals (10+ years), investing typically outperforms savings. For short-term goals, stick with insured savings products.</p></details>
 <details><summary>How much of my savings should be in an emergency fund?</summary>
 <p>Most financial advisors recommend <strong>3–6 months of essential expenses</strong> in an easily accessible emergency fund. If your essential monthly costs (rent, food, utilities, transportation, insurance) total $3,000, aim for $9,000–$18,000. Keep this in a high-yield savings account where it's safe, liquid, and earning some interest. Once your emergency fund is fully stocked, redirect monthly contributions toward investing for long-term goals.</p></details>
 </section>
@@ -3976,27 +4079,6 @@
 <a class="ftc-calc-tile" data-page="hourly" href="#hourly"><strong>Hourly to salary calculator</strong><span>Convert hourly pay to annual, monthly and weekly income, or the reverse.</span></a>
 <a class="ftc-calc-tile" data-page="loan" href="#loan"><strong>Loan payment calculator</strong><span>Monthly payment, total interest and a year-by-year payoff schedule.</span></a>
 <a class="ftc-calc-tile" data-page="mortgage" href="#mortgage"><strong>Mortgage payment calculator</strong><span>Estimate a full monthly payment with taxes, insurance and PMI.</span></a>
-</div>
-</section>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
 </div>
 </section>
 </div>
@@ -4027,27 +4109,6 @@
 </section>
 </div>
 </div>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
 </div>
 <!-- ===== CONTACT PAGE ===== -->
 <div class="ftc-page" id="page-contact">
@@ -4076,27 +4137,6 @@
 </section>
 </div>
 </div>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
 </div>
 <!-- ===== PRIVACY PAGE ===== -->
 <div class="ftc-page" id="page-privacy">
@@ -4125,21 +4165,21 @@
 <h2 style="font-size:1.1rem;margin-bottom:14px">What we actually collect</h2>
 <ul style="color:var(--text-secondary);padding-left:22px">
 <li><strong>Technical data:</strong> hosting services may process IP addresses, request details, browser information, and security logs while delivering this website.</li>
-<li><strong>Cookies and local storage:</strong> the site's light/dark theme preference is saved in your browser. Adsterra advertising may use cookies or similar technologies for advertising, measurement, or fraud prevention, subject to applicable consent requirements.</li>
+<li><strong>Cookies and local storage:</strong> the site's light/dark theme preference is saved in your browser, along with your cookie-consent choice. If you accept advertising cookies, Adsterra Social Bar may use cookies or similar technologies for advertising, measurement, or fraud prevention.</li>
 <li><strong>Anything you email us:</strong> we hold onto that conversation so we can respond and, where relevant, fix or improve a tool.</li>
 </ul>
 </section>
 <section class="ftc-card">
-<h2 style="font-size:1.1rem;margin-bottom:14px">Advertising and sponsored partner links</h2>
-<p style="color:var(--text-secondary)">MoneyTols displays an Adsterra Social Bar and one desktop display banner, alongside clearly labeled sponsored partner links. Advertising and partner destinations may use cookies or similar identifiers for delivery, measurement, and fraud prevention, subject to applicable consent requirements. MoneyTols may earn advertising or referral revenue. External partner websites are responsible for their own content and privacy practices.</p>
+<h2 style="font-size:1.1rem;margin-bottom:14px">Advertising</h2>
+<p style="color:var(--text-secondary)">MoneyTols uses the Adsterra Social Bar as its only advertising placement. The Social Bar script is loaded only after you accept advertising cookies in the consent banner; if you decline, it is not loaded. Adsterra and advertising destinations may use cookies or similar identifiers for ad delivery, measurement, and fraud prevention. MoneyTols may earn advertising revenue. Advertisers and external destinations are responsible for their own content and privacy practices.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Other services we use</h2>
-<p style="color:var(--text-secondary)">We rely on external providers for hosting, web fonts, charts, and Adsterra advertising. These providers may process technical request data when your browser loads their services. Sponsored partner websites are independently operated.</p>
+<p style="color:var(--text-secondary)">We rely on external providers for hosting, web fonts, charts, and Adsterra advertising. These providers may process technical request data when your browser loads their services.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">Your control over this</h2>
-<p style="color:var(--text-secondary)">You can manage or block cookies and clear local storage in your browser; your saved theme preference may reset. Some third-party advertising functionality may depend on your settings and applicable consent choices.</p>
+<p style="color:var(--text-secondary)">A consent banner lets you accept or decline advertising cookies; declining keeps the advertising script from loading, and the calculators work either way. You can change your choice at any time with the "Cookie settings" button in the footer. You can also manage or block cookies and clear local storage in your browser; your saved theme preference and consent choice may then reset. Some third-party advertising functionality may depend on your settings and applicable consent choices.</p>
 </section>
 <section class="ftc-card">
 <h2 style="font-size:1.1rem;margin-bottom:14px">If this policy changes</h2>
@@ -4151,27 +4191,6 @@
 </section>
 </div>
 </div>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
 </div>
 <!-- ===== TERMS PAGE ===== -->
 <div class="ftc-page" id="page-terms">
@@ -4226,27 +4245,7 @@
 </section>
 </div>
 </div>
-<section aria-label="Sponsored offers" class="ftc-sponsored-bar">
-<div class="ftc-sponsored-label">
-<span aria-hidden="true" class="ftc-sponsored-dot"></span>
-<span>Sponsored</span>
-</div>
-<div class="ftc-sponsored-copy">
-<strong>Featured offers</strong>
-<span>Explore a few offers from our partners.</span>
-</div>
-<div class="ftc-sponsored-actions">
-<a class="ftc-sponsored-btn ftc-sponsored-btn-primary" href="https://gigglehiccup.com/v37g356tz?key=b22d5bbc0b74655128a5cacd718fb87f" rel="noopener sponsored" target="_blank">
-<span>Check this offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/r1az0xw9i7?key=d6a2defc1f48afceb62b16b996e0b5a9" rel="noopener sponsored" target="_blank">
-<span>See another offer</span><span aria-hidden="true">→</span>
-</a>
-<a class="ftc-sponsored-btn ftc-sponsored-btn-secondary" href="https://gigglehiccup.com/rkk19r9u?key=baf6d1ab77fa3e5428fd85f964eb8e39" rel="noopener sponsored" target="_blank">
-<span>More offers</span><span aria-hidden="true">→</span>
-</a>
-</div>
-</section>
+<!-- Sponsored partner placements removed: Adsterra Social Bar is the only ad format. -->
 </div>
 </main>
 <footer class="ftc-footer">
@@ -4257,7 +4256,7 @@
 <p class="ftc-footer-source">Figures use the 2026 IRS brackets and standard deductions from Revenue Procedure 2025-32.</p>
 </div>
 <nav aria-label="Footer calculators" class="ftc-footer-col">
-<h2>Calculators</h2>
+<p class="ftc-footer-heading">Calculators</p>
 <a data-page="calculator" href="#calculator">Federal income tax</a>
 <a data-page="hourly" href="#hourly">Hourly to salary</a>
 <a data-page="loan" href="#loan">Loan payment</a>
@@ -4265,15 +4264,16 @@
 <a data-page="savings" href="#savings">Savings growth</a>
 </nav>
 <nav aria-label="Footer company" class="ftc-footer-col">
-<h2>Company</h2>
+<p class="ftc-footer-heading">Company</p>
 <a data-page="about" href="#about">About us</a>
 <a data-page="contact" href="#contact">Contact</a>
 <a href="#more-calculators">All calculators</a>
 </nav>
 <nav aria-label="Footer legal" class="ftc-footer-col">
-<h2>Legal</h2>
+<p class="ftc-footer-heading">Legal</p>
 <a data-page="privacy" href="#privacy">Privacy policy</a>
 <a data-page="terms" href="#terms">Terms of use</a>
+<a href="#cookie-settings" id="tols-cookie-settings">Cookie settings</a>
 <a data-page="contact" href="#contact">Report an issue</a>
 </nav>
 </div>
@@ -4289,6 +4289,20 @@
       "use strict";
       var pages=["calculator","hourly","loan","mortgage","savings","about","contact","privacy","terms"];
       var baseTitle=document.title;
+      var descriptionMeta=document.querySelector('meta[name="description"]');
+      var ogTitle=document.querySelector('meta[property="og:title"]');
+      var ogDescription=document.querySelector('meta[property="og:description"]');
+      var descriptions={
+        calculator:"Estimate 2026 US federal income tax, FICA and take-home pay with clear assumptions and simplified state-tax and credit estimates.",
+        hourly:"Convert an hourly wage to annual, monthly, biweekly and weekly salary using your hours and working weeks.",
+        loan:"Estimate fixed-rate loan payments, total interest, payoff time and the effect of extra monthly payments.",
+        mortgage:"Estimate monthly mortgage principal and interest, property tax, insurance, PMI and HOA costs.",
+        savings:"Project savings growth with an initial balance, monthly contributions, annual return and compound interest.",
+        about:"Learn about MoneyTols and its free browser-based financial calculators.",
+        contact:"Contact MoneyTols about calculator questions, corrections or suggestions.",
+        privacy:"Read the MoneyTols privacy policy, including browser storage and Adsterra Social Bar advertising disclosures.",
+        terms:"Read the MoneyTols terms of use and important calculator estimate disclaimers."
+      };
       var titles={
         calculator:"2026 Federal Income Tax Calculator | Free Take-Home Pay Estimator",
         hourly:"Hourly to Salary Calculator 2026 | MoneyTols",
@@ -4310,12 +4324,29 @@
           if(isActive){el.style.animation="none";void el.offsetWidth;el.style.animation="";}
         });
         document.title=titles[name]||baseTitle;
-        document.querySelectorAll(".ftc-topnav a[data-page]").forEach(function(a){
-          if(a.getAttribute("data-page")===name){a.setAttribute("aria-current","page");}
+        var pageDescription=descriptions[name]||descriptions.calculator;
+        if(descriptionMeta)descriptionMeta.setAttribute("content",pageDescription);
+        if(ogTitle)ogTitle.setAttribute("content",titles[name]||baseTitle);
+        if(ogDescription)ogDescription.setAttribute("content",pageDescription);
+        var twTitle=document.querySelector('meta[name="twitter:title"]');
+        var twDesc=document.querySelector('meta[name="twitter:description"]');
+        var ogUrl=document.querySelector('meta[property="og:url"]');
+        var canonical=document.querySelector('link[rel="canonical"]');
+        if(twTitle)twTitle.setAttribute("content",titles[name]||baseTitle);
+        if(twDesc)twDesc.setAttribute("content",pageDescription);
+        /* Every calculator lives under the one canonical URL; keep og:url in step
+           with it (with the section hash) rather than claiming separate pages. */
+        var url="https://moneytols.com/"+(name==="calculator"?"":"#"+name);
+        if(ogUrl)ogUrl.setAttribute("content",url);
+        if(canonical)canonical.setAttribute("href","https://moneytols.com/");
+        document.querySelectorAll("a[data-page]").forEach(function(a){
+          if(a.getAttribute("data-page")===name&&a.closest(".ftc-topnav")){a.setAttribute("aria-current","page");}
           else{a.removeAttribute("aria-current");}
         });
 
         window.scrollTo(0,0);
+        var h=document.querySelector("#page-"+name+" h1");
+        if(h){ h.setAttribute("tabindex","-1"); try{ h.focus({preventScroll:true}); }catch(e){ h.focus(); } }
       }
       document.querySelectorAll("[data-page]").forEach(function(a){
         a.addEventListener("click",function(e){
@@ -4325,22 +4356,33 @@
           showPage(name);
         });
       });
-      window.addEventListener("popstate",function(){
-        showPage(location.hash.replace("#",""));
-      });
-      var moreNav=document.querySelector('.ftc-topnav a[href="#more-calculators"]');
-      if(moreNav){
-        moreNav.addEventListener("click",function(e){
+      function syncRouteFromUrl(){
+        var route=location.hash.replace(/^#/,"");
+        if(route==="more-calculators"){showPage("calculator");scrollMore();return;}
+        if(pages.indexOf(route)===-1){showPage("calculator");return;}
+        showPage(route);
+      }
+      window.addEventListener("popstate",syncRouteFromUrl);
+      window.addEventListener("hashchange",syncRouteFromUrl);
+      function scrollMore(){var sec=document.getElementById("more-calculators");if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}}
+      document.querySelectorAll('a[href="#more-calculators"]').forEach(function(a){
+        a.addEventListener("click",function(e){
           e.preventDefault();
           history.pushState(null,"","#calculator");
           showPage("calculator");
-          var sec=document.getElementById("more-calculators");
-          if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}
+          scrollMore();
         });
-      }
-      function scrollMore(){var sec=document.getElementById("more-calculators");if(sec){setTimeout(function(){sec.scrollIntoView({behavior:"smooth",block:"start"});},60);}}
+      });
       if(location.hash==="#more-calculators"){showPage("calculator");scrollMore();}
-      else{showPage(location.hash.replace("#","") || "calculator");}
+      else{
+        var initial=location.hash.replace("#","") || "calculator";
+        if(pages.indexOf(initial)===-1){
+          /* Unknown hash: normalise the URL rather than leaving a dead anchor. */
+          try{history.replaceState(null,"","#calculator");}catch(e){}
+          initial="calculator";
+        }
+        showPage(initial);
+      }
     })();
   </script>
 <script>
@@ -4359,7 +4401,7 @@
       var SS_WAGE_BASE = 184500, SS_RATE = .062, MC_RATE = .0145, MC_SURTAX = .009;
       var CTC = 2200, ACTC_MAX = 1700, ACTC_EARNED_INCOME_THRESHOLD = 2500, ACTC_RATE = 0.15;
 
-      var STATES = [["",'No state tax estimate',0],["AL","Alabama",.05],["AK","Alaska",0],["AZ","Arizona",.025],["AR","Arkansas",.039],["CA","California",.08],["CO","Colorado",.044],["CT","Connecticut",.05],["DE","Delaware",.052],["DC","District of Columbia",.065],["FL","Florida",0],["GA","Georgia",.0519],["HI","Hawaii",.079],["ID","Idaho",.053],["IL","Illinois",.0495],["IN","Indiana",.03],["IA","Iowa",.038],["KS","Kansas",.0558],["KY","Kentucky",.04],["LA","Louisiana",.03],["ME","Maine",.0675],["MD","Maryland",.0475],["MA","Massachusetts",.05],["MI","Michigan",.0425],["MN","Minnesota",.068],["MS","Mississippi",.044],["MO","Missouri",.047],["MT","Montana",.059],["NE","Nebraska",.052],["NV","Nevada",0],["NH","New Hampshire",0],["NJ","New Jersey",.0637],["NM","New Mexico",.049],["NY","New York",.0585],["NC","North Carolina",.0425],["ND","North Dakota",.0195],["OH","Ohio",.035],["OK","Oklahoma",.0475],["OR","Oregon",.0875],["PA","Pennsylvania",.0307],["RI","Rhode Island",.0475],["SC","South Carolina",.062],["SD","South Dakota",0],["TN","Tennessee",0],["TX","Texas",0],["UT","Utah",.0455],["VT","Vermont",.066],["VA","Virginia",.0575],["WA","Washington",0],["WV","West Virginia",.0482],["WI","Wisconsin",.053],["WY","Wyoming",0]];
+      var STATES = [["",'No state tax estimate',0],["AL","Alabama",.05],["AK","Alaska",0],["AZ","Arizona",.025],["AR","Arkansas",.039],["CA","California",.08],["CO","Colorado",.044],["CT","Connecticut",.05],["DE","Delaware",.052],["DC","District of Columbia",.065],["FL","Florida",0],["GA","Georgia",.0499],["HI","Hawaii",.079],["ID","Idaho",.053],["IL","Illinois",.0495],["IN","Indiana",.0295],["IA","Iowa",.038],["KS","Kansas",.0558],["KY","Kentucky",.035],["LA","Louisiana",.03],["ME","Maine",.0675],["MD","Maryland",.0475],["MA","Massachusetts",.05],["MI","Michigan",.0425],["MN","Minnesota",.068],["MS","Mississippi",.04],["MO","Missouri",.047],["MT","Montana",.0565],["NE","Nebraska",.0455],["NV","Nevada",0],["NH","New Hampshire",0],["NJ","New Jersey",.0637],["NM","New Mexico",.049],["NY","New York",.0585],["NC","North Carolina",.0399],["ND","North Dakota",.0195],["OH","Ohio",.0275],["OK","Oklahoma",.045],["OR","Oregon",.0875],["PA","Pennsylvania",.0307],["RI","Rhode Island",.0475],["SC","South Carolina",.06],["SD","South Dakota",0],["TN","Tennessee",0],["TX","Texas",0],["UT","Utah",.045],["VT","Vermont",.066],["VA","Virginia",.0575],["WA","Washington",0],["WV","West Virginia",.0482],["WI","Wisconsin",.053],["WY","Wyoming",0]];
 
       var $ = function(id){return document.getElementById(id);};
       var money = function(n){return n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});};
@@ -4389,7 +4431,7 @@
         incomeRange.value=Math.min(v,+incomeRange.max);
         render();
       });
-      ["ftc-status","ftc-pretax","ftc-ficaexempt","ftc-dependents","ftc-itemized","ftc-state"].forEach(function(id){
+      ["ftc-status","ftc-pretax","ftc-ficaexempt","ftc-dependents","ftc-itemized","ftc-state","ftc-newded"].forEach(function(id){
         $(id).addEventListener("input",render);$(id).addEventListener("change",render);
       });
 
@@ -4435,11 +4477,14 @@
         var itemized=Number(itemizedRaw);
         var ficaExRaw=$("ftc-ficaexempt").value;
         var ficaEx=ficaExRaw===""?0:Number(ficaExRaw);
+        var newDedRaw=$("ftc-newded").value;
+        var newDed=newDedRaw===""?0:Number(newDedRaw);
         var error=[];
 
         if(grossRaw==="" || !Number.isFinite(gross) || gross<0) error.push("Enter an annual income of $0 or more.");
         if(pretaxRaw==="" || !Number.isFinite(pretax) || pretax<0) error.push("Pre-tax deductions must be $0 or more.");
         if(grossRaw!=="" && Number.isFinite(gross) && gross>=0 && Number.isFinite(pretax) && pretax>gross) error.push("Pre-tax deductions cannot exceed gross income.");
+        if(!Number.isFinite(newDed)||newDed<0) error.push("Other deductions must be $0 or more.");
         if(!Number.isFinite(ficaEx) || ficaEx<0) error.push("FICA-exempt amount must be $0 or more.");
         else if(Number.isFinite(pretax) && ficaEx>pretax) error.push("FICA-exempt amount cannot exceed your pre-tax deductions.");
         if(depsRaw==="" || !Number.isFinite(deps) || !Number.isInteger(deps) || deps<0 || deps>20) error.push("Children must be a whole number from 0 to 20.");
@@ -4452,6 +4497,11 @@
           errorEl.style.display="block";
           return;
         }
+        /* Clamp everything once, up front, so no path below sees NaN or a raw string. */
+        gross=Number.isFinite(gross)?gross:0;
+        pretax=Number.isFinite(pretax)?pretax:0;
+        deps=Number.isFinite(deps)?deps:0;
+        itemized=Number.isFinite(itemized)?itemized:0;
         errorEl.textContent="";
         errorEl.style.display="none";
 
@@ -4459,16 +4509,30 @@
         pretax=Math.min(Math.max(0,pretax),gross);
         deps=Math.max(0,Math.min(20,Math.floor(deps)));
         ficaEx=Math.min(Math.max(0,ficaEx),pretax);
+        newDed=Math.max(0,newDed);
 
         var ded=itemizing?Math.max(0,itemized):STD[status];
+        var itemNote=$("ftc-item-note");
+        if(itemNote){
+          var stdAmt=STD[status];
+          if(itemizing&&itemized<stdAmt){
+            itemNote.textContent="Heads up: your itemized total is below the "+money(stdAmt)+" standard deduction for this filing status, so your tax is higher than it would be with the standard deduction. The IRS lets you take the larger of the two.";
+            itemNote.style.display="block";
+          } else { itemNote.style.display="none"; }
+        }
         var afterPretax=gross-pretax;
-        var taxable=Math.max(0,afterPretax-ded);
+        newDed=Math.min(newDed,Math.max(0,afterPretax-ded));
+        var taxable=Math.max(0,afterPretax-ded-newDed);
 
         var res=bracketTax(taxable,status);
         var agiApprox=Math.max(0,gross-pretax);
         var ctcPhaseoutStart=(status==="mfj")?400000:200000;
         var ctcReduction=Math.max(0,Math.ceil((agiApprox-ctcPhaseoutStart)/1000))*50;
-        var totalCtc=Math.max(0,deps*CTC-ctcReduction);
+        /* Only apply the Child Tax Credit when the user actually entered children.
+           CTC: up to $2,200/child, phased out ~$50 per $1,000 of AGI above the
+           threshold. ACTC: refundable up to $1,700/child, 15% of earned income
+           over $2,500. Both are simplified models; eligibility rules are not verified. */
+        var totalCtc=deps>0?Math.max(0,deps*CTC-ctcReduction):0;
         var nonrefundableCtc=Math.min(res.tax,totalCtc);
         var remainingCtc=Math.max(0,totalCtc-nonrefundableCtc);
         var actcEarned=Math.max(0,(afterPretax-ACTC_EARNED_INCOME_THRESHOLD)*ACTC_RATE);
@@ -4480,7 +4544,8 @@
         var ss=Math.min(ficaWages,SS_WAGE_BASE)*SS_RATE;
         var mc=ficaWages*MC_RATE+Math.max(0,ficaWages-MEDICARE_THRESHOLD[status])*MC_SURTAX;
         var rate=Number((sel && sel.selectedOptions[0] && sel.selectedOptions[0].dataset.rate)||0);
-        var stateTax=taxable*rate;
+        /* This is an intentionally simplified estimate: a representative flat state rate is applied to approximate AGI (gross income less entered pre-tax deductions), not to federal taxable income. Actual state rules vary. */
+        var stateTax=agiApprox*rate;
 
         var total=fed+ss+mc+stateTax;
         var net=Math.max(0,gross-total-pretax);
@@ -4512,7 +4577,7 @@
           tb.appendChild(tr);
         });
 
-        last={status:$("ftc-status").selectedOptions[0].text,gross:gross,pretax:pretax,ded:ded,taxable:taxable,
+        last={status:$("ftc-status").selectedOptions[0].text,gross:gross,pretax:pretax,ded:ded,newDed:newDed,taxable:taxable,
           fed:fed,ss:ss,mc:mc,state:stateTax,stateName:(sel && sel.selectedOptions[0] ? sel.selectedOptions[0].text : "N/A"),total:total,net:net,
           eff:federalEff,totalEff:totalEff,marg:res.marginal,credits:credits,refundableActc:refundableActc};
 
@@ -4553,7 +4618,7 @@
         if(!chart){
           chart=new Chart(ctx,{type:"doughnut",data:{
             labels:["Take-home pay","Federal tax","FICA","State tax"],
-            datasets:[{data:data,backgroundColor:["rgba(16,185,129,0.9)","rgba(99,102,241,0.9)","rgba(245,158,11,0.9)","rgba(236,72,153,0.9)"],borderWidth:0,hoverOffset:8}]},
+            datasets:[{data:data,backgroundColor:["rgba(13,148,136,0.9)","rgba(16,185,129,0.9)","rgba(245,158,11,0.9)","rgba(100,116,139,0.9)"],borderWidth:0,hoverOffset:8}]},
             options:{responsive:true,maintainAspectRatio:false,cutout:"64%",
               plugins:{legend:{position:"bottom",labels:{boxWidth:9,usePointStyle:true,pointStyle:"circle",padding:16,
                   color:function(){return tolsCssVar("--text-secondary","#3d4f6b");},
@@ -4600,6 +4665,7 @@
           "Pre-tax deductions: "+money(last.pretax),
           "Refundable Additional Child Tax Credit (paid as a refund at filing, not included in take-home or total tax): "+money(last.refundableActc),
           (itemizing?"Itemized":"Standard")+" deduction: "+money(last.ded),
+          "Additional eligible deductions (user-entered estimate): "+money(last.newDed),
           "Taxable income: "+money(last.taxable),
           "Federal income tax: "+money(last.fed),
           "Social Security: "+money(last.ss),
@@ -4625,6 +4691,7 @@
         $("ftc-dependents").value="0";
         $("ftc-ficaexempt").value="0";
         $("ftc-itemized").value="20000";
+        $("ftc-newded").value="0";
         $("ftc-state").value="";
         setMode(false);
         render();
@@ -4690,7 +4757,7 @@
         hrMode=m;
         $("hr-mode-h").setAttribute("aria-pressed",m==="h"?"true":"false");
         $("hr-mode-s").setAttribute("aria-pressed",m==="s"?"true":"false");
-        $("hr-amount-label").textContent=m==="h"?"Hourly rate ($)":"Annual salary ($)";
+        $("hr-amount-label").textContent=m==="h"?"Hourly rate":"Annual salary";
         $("hr-amount").step=m==="h"?"0.5":"1000";
         hrCalc();
       }
@@ -4728,6 +4795,13 @@
           }
           return {months:months,interest:interest,rows:rows};
         }
+        /* If the payment cannot cover the first month's interest the balance never
+           falls, so the schedule would spin forever; surface it instead. */
+        var firstInterest=P*r;
+        if(base<=firstInterest){
+          err("ln-error","At this rate and term the payment cannot cover the monthly interest, so the loan never amortizes. Increase the term or reduce the rate or amount.");
+          clear(ids);$("ln-table").innerHTML="";return;
+        }
         var plain=run(base),withExtra=extra>0?run(base+extra):plain;
         set("ln-o-pmt",usd2.format(base+extra));
         set("ln-o-int",usd0.format(withExtra.interest));
@@ -4745,8 +4819,8 @@
 
       function mgCalc(){
         var price=val("mg-price"),down=val("mg-down"),rate=val("mg-rate"),term=val("mg-term"),
-            tax=val("mg-tax"),ins=val("mg-ins"),hoa=val("mg-hoa");
-        if(isNaN(tax)||tax<0)tax=0;if(isNaN(ins)||ins<0)ins=0;if(isNaN(hoa)||hoa<0)hoa=0;
+            tax=val("mg-tax"),ins=val("mg-ins"),hoa=val("mg-hoa"),pmiRate=val("mg-pmi");
+        if(isNaN(tax)||tax<0)tax=0;if(isNaN(ins)||ins<0)ins=0;if(isNaN(hoa)||hoa<0)hoa=0;if(isNaN(pmiRate)||pmiRate<0)pmiRate=0.6;
         var ids=["mg-o-total","mg-o-pi","mg-o-loan","mg-o-int","mg-l-pi","mg-l-tax","mg-l-ins","mg-l-pmi","mg-l-hoa","mg-l-total"];
         if(!(price>0)||!(down>=0&&down<=100)||!(rate>=0&&rate<=30)||!(term>0)){
           err("mg-error","Enter a home price above $0, a down payment of 0–100% and an interest rate of 0–30%.");
@@ -4756,7 +4830,7 @@
         var downAmt=price*down/100,loan=price-downAmt,n=term*12;
         var pi=loan>0?pmt(loan,rate,n):0;
         var taxM=price*tax/100/12,insM=ins/12;
-        var pmi=(down<20&&loan>0)?loan*0.006/12:0;
+        var pmi=(down<20&&loan>0)?loan*(pmiRate/100)/12:0;
         var total=pi+taxM+insM+pmi+hoa;
         set("mg-o-total",usd0.format(total));
         set("mg-o-pi",usd0.format(pi));
@@ -4768,10 +4842,10 @@
         set("mg-l-pmi",usd2.format(pmi));
         set("mg-l-hoa",usd2.format(hoa));
         set("mg-l-total",usd2.format(total));
-        set("mg-pmi-hint",down<20?"(estimated, down payment under 20%)":"(not needed at 20% or more down)");
+        set("mg-pmi-hint",down<20?"(at "+pmiRate.toFixed(2)+"%/yr, down payment under 20%)":"(not needed at 20% or more down)");
         set("mg-down-note","Down payment: "+usd0.format(downAmt)+" ("+down+"% of the price).");
       }
-      on(["mg-price","mg-down","mg-rate","mg-term","mg-tax","mg-ins","mg-hoa"],mgCalc);
+      on(["mg-price","mg-down","mg-rate","mg-term","mg-tax","mg-ins","mg-hoa","mg-pmi"],mgCalc);
 
       function svCalc(){
         var init=val("sv-init"),mon=val("sv-monthly"),rate=val("sv-rate"),yrs=val("sv-years");
@@ -4897,9 +4971,45 @@
   },{passive:true});
 })();
 </script>
-<!-- Adsterra SocialBar_1: updated publisher code -->
-<script data-cfasync="false" src="https://bauval.org/14/a013675ad0e434ae622a2e2a19ceb1a4"></script>
-<!-- Adsterra Popunder_1: publisher-provided code -->
-<script data-cfasync="false" src="https://abscloud.org/1/88fe24305dd70c11f5ee2fb12de9239a"></script>
+<!-- Adsterra SocialBar_1: loaded only after the visitor accepts advertising cookies -->
+<script id="tols-consent-script">
+(function () {
+  "use strict";
+  var KEY = "tols-consent";
+  var AD_SRC = "https://bauval.org/14/a013675ad0e434ae622a2e2a19ceb1a4";
+  var banner = document.getElementById("tols-consent");
+  var accept = document.getElementById("tols-consent-accept");
+  var decline = document.getElementById("tols-consent-decline");
+  var choice = null;
+  try { choice = localStorage.getItem(KEY); } catch (e) {}
+
+  function loadAds() {
+    if (document.getElementById("tols-ad-socialbar")) return;
+    var s = document.createElement("script");
+    s.id = "tols-ad-socialbar";
+    s.async = true;
+    s.setAttribute("data-cfasync", "false");
+    s.src = AD_SRC;
+    document.body.appendChild(s);
+  }
+  function save(v) {
+    choice = v;
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+    if (banner) banner.hidden = true;
+    if (v === "accepted") loadAds();
+  }
+  if (choice === "accepted") { loadAds(); }
+  else if (choice !== "declined" && banner) { banner.hidden = false; }
+  if (accept) accept.addEventListener("click", function () { save("accepted"); });
+  if (decline) decline.addEventListener("click", function () { save("declined"); });
+
+  var settings = document.getElementById("tols-cookie-settings");
+  if (settings) settings.addEventListener("click", function (e) {
+    e.preventDefault();
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    if (banner) banner.hidden = false;
+  });
+})();
+</script>
 </body>
 </html>
