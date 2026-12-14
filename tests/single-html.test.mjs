@@ -13,16 +13,20 @@ const illustrations=['federal-income-tax-calculator-2026','hourly-to-salary-calc
 function extractFunction(name){
   const start=html.indexOf('function '+name+'(');
   assert.notEqual(start,-1,'Missing actual calculator function '+name);
-  let i=html.indexOf('{',start),depth=0,quote='',escape=false;
+  let i=html.indexOf('{',start),depth=0,quote='',escape=false,lineComment=false,blockComment=false;
   for(;i<html.length;i++){
-    const c=html[i];
+    const ch=html[i],next=html[i+1];
+    if(lineComment){if(ch==='\\n')lineComment=false;continue;}
+    if(blockComment){if(ch==='*'&&next==='/'){blockComment=false;i++;}continue;}
     if(quote){
-      if(escape) escape=false; else if(c==='\\') escape=true; else if(c===quote) quote='';
-    }else{
-      if(c==='"'||c==="'"||c==='`')quote=c;
-      else if(c==='{')depth++;
-      else if(c==='}'&&--depth===0)return html.slice(start,i+1);
+      if(escape) escape=false; else if(ch==='\\\\') escape=true; else if(ch===quote) quote='';
+      continue;
     }
+    if(ch==='/'&&next==='/'){lineComment=true;i++;continue;}
+    if(ch==='/'&&next==='*'){blockComment=true;i++;continue;}
+    if(ch==='"'||ch==="'"||ch==='`'){quote=ch;continue;}
+    if(ch==='{')depth++;
+    else if(ch==='}'&&--depth===0)return html.slice(start,i+1);
   }
   throw new Error('Unterminated '+name);
 }
@@ -55,14 +59,19 @@ test('single HTML routes, metadata and sitemap',()=>{
   assert.ok(robots.includes('Sitemap: https://moneytols.com/sitemap.xml'));
   assert.match(html,/name="viewport"/);
 });
-test('only active Adsterra Social Bar and Popunder, and labeled sponsored offers',()=>{
-  assert.equal((html.match(/src="https:\/\/bauval.org\/14\/a013675ad0e434ae622a2e2a19ceb1a4"/g)||[]).length,1);
-  assert.equal((html.match(/src="https:\/\/abscloud.org\/1\/88fe24305dd70c11f5ee2fb12de9239a"/g)||[]).length,1);
-  assert.doesNotMatch(html,/bauval.org\/22\/de92a391780c180a5e472f0280631943/);
-  assert.equal((html.match(/<section aria-label="Sponsored offers"/g)||[]).length,9);
-  assert.equal((html.match(/rel="noopener sponsored"/g)||[]).length,27);
+test('Adsterra Social Bar is the only advertising placement',()=>{
+  assert.equal((html.match(/https:\/\/bauval.org\/14\/a013675ad0e434ae622a2e2a19ceb1a4/g)||[]).length,1,
+    'Social Bar script URL is present exactly once');
+  assert.doesNotMatch(html,/abscloud.org\/1\/88fe24305dd70c11f5ee2fb12de9239a|bauval.org\/22\/de92a391780c180a5e472f0280631943/,
+    'Popunder and other ad zones must be absent');
+  assert.equal((html.match(/<section aria-label="Sponsored offers"/g)||[]).length,0,
+    'Sponsored offer sections must be absent');
+  assert.equal((html.match(/rel="noopener sponsored"/g)||[]).length,0,
+    'Sponsored affiliate links must be absent');
   assert.doesNotMatch(html,/class="tols-display-ad"|class="tols-ad-slot"/);
   assert.doesNotMatch(html,/adsbygoogle|ca-pub-|googlesyndication/i);
+  assert.match(html,/if\s*\(choice\s*===\s*"accepted"\)\s*\{\s*loadAds\(\)/,
+    'Social Bar must load only after consent has been accepted');
 });
 test('referenced images and brand assets exist',()=>{
   for(const name of illustrations){
@@ -127,7 +136,7 @@ test('loan calculator handles zero interest, extra payments and invalid principa
   assert.match(bad.output.get('ln-error'),/loan amount above/);
 });
 test('mortgage calculator handles PMI boundary and a zero-rate mortgage',()=>{
-  const base={'mg-price':240000,'mg-down':20,'mg-rate':0,'mg-term':30,'mg-tax':0,'mg-ins':0,'mg-hoa':0};
+  const base={'mg-price':240000,'mg-down':20,'mg-rate':0,'mg-term':30,'mg-tax':0,'mg-ins':0,'mg-hoa':0,'mg-pmi':0.6};
   const a=mockCalc('mgCalc',base);
   assert.equal(amount(a.output,'mg-o-loan'),192000);
   assert.ok(Math.abs(amount(a.output,'mg-l-pi')-533.33)<.01);
